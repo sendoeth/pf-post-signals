@@ -1,7 +1,7 @@
 {
  "schema": "pf-post-signals.refresh_log.v1",
- "refreshed_at": "2026-12-11T10:57:00Z",
- "started_at": "2026-12-11T10:56:30Z",
+ "refreshed_at": "2026-12-13T09:10:05Z",
+ "started_at": "2026-12-13T09:09:37Z",
  "records": 59,
  "refreshed": 59,
  "failures": [],
@@ -86,15 +86,15 @@
    "post_id": "1776235528741937435",
    "asset": "SILVER",
    "latest_before": {
-    "at": "2026-12-10T09:36:40Z",
-    "price": 45.27
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:28Z",
     "price": 44.145
    },
-   "since_post_before": 0.6281244380507105,
-   "since_post_after": 0.5876640891925915,
+   "latest_after": {
+    "at": "2026-12-11T21:59:59Z",
+    "price": 43.682
+   },
+   "since_post_before": 0.5876640891925915,
+   "since_post_after": 0.5710124078403165,
    "horizons_filled": [],
    "status": "closed -> closed"
   },
@@ -103,15 +103,15 @@
    "post_id": "1970742039722479782",
    "asset": "ZEC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 789.86
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 720.11
    },
-   "since_post_before": 13.495503762158194,
-   "since_post_after": 12.215452376582858,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 728.53
+   },
+   "since_post_before": 12.215452376582858,
+   "since_post_after": 12.369976142411451,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -120,15 +120,15 @@
    "post_id": "1985733515221078204",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.5385041157196206,
-   "since_post_after": -0.5458686694635175,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.5458686694635175,
+   "since_post_after": -0.5325277803564483,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -137,15 +137,15 @@
    "post_id": "1993658195982876720",
    "asset": "SILVER",
    "latest_before": {
-    "at": "2026-12-10T09:36:40Z",
-    "price": 45.27
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:28Z",
     "price": 44.145
    },
-   "since_post_before": -0.13738567073170715,
-   "since_post_after": -0.15882240853658525,
+   "latest_after": {
+    "at": "2026-12-11T21:59:59Z",
+    "price": 43.682
+   },
+   "since_post_before": -0.15882240853658525,
+   "since_post_after": -0.1676448170731707,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -154,15 +154,15 @@
    "post_id": "1999149068459618541",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": 0.05863192182410426,
-   "since_post_after": 0.02759235184995834,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": 0.02759235184995834,
+   "since_post_after": 0.03020697915601578,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -171,15 +171,15 @@
    "post_id": "2003111794072801304",
    "asset": "GOLD",
    "latest_before": {
-    "at": "2026-12-10T09:36:51Z",
-    "price": 3785.8
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 3754.0
    },
-   "since_post_before": -0.15017505388233154,
-   "since_post_after": -0.15731342180629526,
+   "latest_after": {
+    "at": "2026-12-11T21:59:55Z",
+    "price": 3743.7
+   },
+   "since_post_before": -0.15731342180629526,
+   "since_post_after": -0.15962553468732754,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -188,15 +188,15 @@
    "post_id": "2003490330650575038",
    "asset": "COPPER",
    "latest_before": {
-    "at": "2026-12-10T09:36:50Z",
-    "price": 5.59
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 5.5315
    },
-   "since_post_before": 0.0053956834532373765,
-   "since_post_after": -0.005125899280575386,
+   "latest_after": {
+    "at": "2026-12-11T21:59:58Z",
+    "price": 5.464
+   },
+   "since_post_before": -0.005125899280575386,
+   "since_post_after": -0.01726618705035954,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -205,15 +205,15 @@
    "post_id": "2009356789356314714",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.4762318120465694,
-   "since_post_after": -0.4845901075393695,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.4845901075393695,
+   "since_post_after": -0.46944905525416203,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -222,15 +222,15 @@
    "post_id": "2011105173104705981",
    "asset": "GOLD",
    "latest_before": {
-    "at": "2026-12-10T09:36:51Z",
-    "price": 3785.8
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 3754.0
    },
-   "since_post_before": -0.18192626220687325,
-   "since_post_after": -0.18879792601949452,
+   "latest_after": {
+    "at": "2026-12-11T21:59:55Z",
+    "price": 3743.7
+   },
+   "since_post_before": -0.18879792601949452,
+   "since_post_after": -0.19102365360660145,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -239,15 +239,15 @@
    "post_id": "2011110630338535867",
    "asset": "COPPER",
    "latest_before": {
-    "at": "2026-12-10T09:36:50Z",
-    "price": 5.59
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 5.5315
    },
-   "since_post_before": -0.0722761596548005,
-   "since_post_after": -0.08198489751887805,
+   "latest_after": {
+    "at": "2026-12-11T21:59:58Z",
+    "price": 5.464
+   },
+   "since_post_before": -0.08198489751887805,
+   "since_post_after": -0.09318728736204462,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -256,15 +256,15 @@
    "post_id": "2016523209500131511",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": 0.04053006374547752,
-   "since_post_after": 0.010021248492505519,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": 0.010021248492505519,
+   "since_post_after": 0.01259116751852063,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -273,15 +273,15 @@
    "post_id": "2017256982743339269",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.42539372444283996,
-   "since_post_after": -0.43456329440448704,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.43456329440448704,
+   "since_post_after": -0.4179526184189635,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -290,15 +290,15 @@
    "post_id": "2022006665764082140",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": 0.06087109263501511,
-   "since_post_after": 0.02976586915313284,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": 0.02976586915313284,
+   "since_post_after": 0.03238602680172442,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -307,15 +307,15 @@
    "post_id": "2023793838322782454",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.2946258562242363,
-   "since_post_after": -0.30588222051336134,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.30588222051336134,
+   "since_post_after": -0.28549131660361127,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -324,15 +324,15 @@
    "post_id": "2028472872604209602",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": 0.067850302048033,
-   "since_post_after": 0.03654044496832176,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": 0.03654044496832176,
+   "since_post_after": 0.03917783998821256,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -341,15 +341,15 @@
    "post_id": "2031739333057659161",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": 0.07189339485905277,
-   "since_post_after": 0.04046499245718338,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": 0.04046499245718338,
+   "since_post_after": 0.04311237317715255,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -358,15 +358,15 @@
    "post_id": "2062277523288068152",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.2673896319596254,
-   "since_post_after": -0.2790806320585374,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.2790806320585374,
+   "since_post_after": -0.2579023853793583,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -375,15 +375,15 @@
    "post_id": "2062554209212358962",
    "asset": "GOLD",
    "latest_before": {
-    "at": "2026-12-10T09:36:51Z",
-    "price": 3785.8
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 3754.0
    },
-   "since_post_before": -0.15962616616631153,
-   "since_post_after": -0.1666851465445437,
+   "latest_after": {
+    "at": "2026-12-11T21:59:55Z",
+    "price": 3743.7
+   },
+   "since_post_before": -0.1666851465445437,
+   "since_post_after": -0.16897154584944285,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -392,15 +392,15 @@
    "post_id": "2094827036812435935",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.3862442153920027,
-   "since_post_after": -0.3960385334245923,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.3960385334245923,
+   "since_post_after": -0.37829612630855636,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -409,15 +409,15 @@
    "post_id": "corbanu:cbrs-entry",
    "asset": "XYZ:CBRS",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 102.88
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 100.01
    },
-   "since_post_before": -0.5081982886371241,
-   "since_post_after": -0.5219178737033319,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 106.71
+   },
+   "since_post_before": -0.5219178737033319,
+   "since_post_after": -0.4898895740714183,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -426,15 +426,15 @@
    "post_id": "corbanu:cxmt-entry",
    "asset": "XYZ:CXMT",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 6.1183
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 5.9099
    },
-   "since_post_before": -0.2671729209836027,
-   "since_post_after": -0.2921342931404137,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 6.0089
+   },
+   "since_post_before": -0.2921342931404137,
+   "since_post_after": -0.280276443603349,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -443,15 +443,15 @@
    "post_id": "2097324043334451439",
    "asset": "COPX",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 64.45
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 60.74
    },
-   "since_post_before": -0.3237855419158535,
-   "since_post_after": -0.36271115307942503,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 60.99
+   },
+   "since_post_before": -0.36271115307942503,
+   "since_post_after": -0.3600881334592383,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -460,15 +460,15 @@
    "post_id": "corbanu:jp225-entry",
    "asset": "XYZ:JP225",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 59664.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 57584.0
    },
-   "since_post_before": -0.06224066390041494,
-   "since_post_after": -0.09493272978750156,
+   "latest_after": {
+    "at": "2026-12-13T08:00:00Z",
+    "price": 58382.0
+   },
+   "since_post_before": -0.09493272978750156,
+   "since_post_after": -0.08239029297120581,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -477,15 +477,15 @@
    "post_id": "corbanu:kioxia-entry",
    "asset": "XYZ:KIOXIA",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 58.744
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 55.082
    },
-   "since_post_before": -0.46536419622000424,
-   "since_post_after": -0.4986924733792434,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 57.137
+   },
+   "since_post_before": -0.4986924733792434,
+   "since_post_after": -0.4799896854048479,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -494,15 +494,15 @@
    "post_id": "2100953898630443447",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.41158541067878895,
-   "since_post_after": -0.42097533378396734,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.42097533378396734,
+   "since_post_after": -0.4039654880789366,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -511,15 +511,15 @@
    "post_id": "2102014028855820403",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.4418269399810133,
-   "since_post_after": -0.4507342686028386,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.4507342686028386,
+   "since_post_after": -0.4345986428044021,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -528,15 +528,15 @@
    "post_id": "2102024327075877097",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.44276314596329436,
-   "since_post_after": -0.45165553460513996,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.45165553460513996,
+   "since_post_after": -0.43554697258043673,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -545,15 +545,15 @@
    "post_id": "corbanu:orcl-entry",
    "asset": "XYZ:ORCL",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 98.048
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 95.287
    },
-   "since_post_before": -0.2891982021168624,
-   "since_post_after": -0.3092141510801797,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 99.266
+   },
+   "since_post_before": -0.3092141510801797,
+   "since_post_after": -0.28036827606205594,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -562,15 +562,15 @@
    "post_id": "corbanu:aapl-entry",
    "asset": "XYZ:AAPL",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 348.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 340.62
    },
-   "since_post_before": 0.022597043871763978,
-   "since_post_after": 0.0009109341482764766,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 340.51
+   },
+   "since_post_before": 0.0009109341482764766,
+   "since_post_after": 0.000587699450500967,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -579,15 +579,15 @@
    "post_id": "corbanu:skhx-entry",
    "asset": "XYZ:SKHX",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 950.6
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 894.47
    },
-   "since_post_before": -0.30353872078540556,
-   "since_post_after": -0.34466261264561504,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 927.24
+   },
+   "since_post_before": -0.34466261264561504,
+   "since_post_after": -0.32065352773096933,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -596,15 +596,15 @@
    "post_id": "2104977267109896477",
    "asset": "SILVER",
    "latest_before": {
-    "at": "2026-12-10T09:36:40Z",
-    "price": 45.27
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:28Z",
     "price": 44.145
    },
-   "since_post_before": -0.25914409622780454,
-   "since_post_after": -0.2775550282300957,
+   "latest_after": {
+    "at": "2026-12-11T21:59:59Z",
+    "price": 43.682
+   },
+   "since_post_before": -0.2775550282300957,
+   "since_post_after": -0.2851321495785941,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -613,15 +613,15 @@
    "post_id": "corbanu:cbrs-add",
    "asset": "XYZ:CBRS",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 102.88
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 100.01
    },
-   "since_post_before": -0.4660854221807048,
-   "since_post_after": -0.4809798121334786,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 106.71
+   },
+   "since_post_before": -0.4809798121334786,
+   "since_post_after": -0.44620893663397165,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -630,15 +630,15 @@
    "post_id": "2105699317004583026",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.4343958575805801,
-   "since_post_after": -0.4434217714543598,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.4434217714543598,
+   "since_post_after": -0.4270713284720078,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -647,15 +647,15 @@
    "post_id": "2106744910896312646",
    "asset": "SILVER",
    "latest_before": {
-    "at": "2026-12-10T09:36:40Z",
-    "price": 45.27
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:28Z",
     "price": 44.145
    },
-   "since_post_before": -0.25859810022928265,
-   "since_post_after": -0.2770226007206027,
+   "latest_after": {
+    "at": "2026-12-11T21:59:59Z",
+    "price": 43.682
+   },
+   "since_post_before": -0.2770226007206027,
+   "since_post_after": -0.28460530625614144,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -664,15 +664,15 @@
    "post_id": "2106750657877434407",
    "asset": "COPX",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 64.45
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 60.74
    },
-   "since_post_before": -0.25058139534883717,
-   "since_post_after": -0.2937209302325581,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 60.99
+   },
+   "since_post_before": -0.2937209302325581,
+   "since_post_after": -0.290813953488372,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -681,15 +681,15 @@
    "post_id": "2107063137958564197",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": -0.058387142875703235,
-   "since_post_after": -0.08599566059062747,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": -0.08599566059062747,
+   "since_post_after": -0.08367004898075858,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -698,15 +698,15 @@
    "post_id": "2107475725573906895",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": -0.06946138537587476,
-   "since_post_after": -0.09674520125826547,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": -0.09674520125826547,
+   "since_post_after": -0.09444694100276052,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -715,15 +715,15 @@
    "post_id": "2110764348981612915",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.4199713280105071,
-   "since_post_after": -0.4292274286028853,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.4292274286028853,
+   "since_post_after": -0.4124600023797922,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -732,15 +732,15 @@
    "post_id": "2112915214479798344",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.43689506124157873,
-   "since_post_after": -0.44588109281021704,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.44588109281021704,
+   "since_post_after": -0.4296028966236287,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -749,15 +749,15 @@
    "post_id": "2112919830357577753",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.43689506124157873,
-   "since_post_after": -0.44588109281021704,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.44588109281021704,
+   "since_post_after": -0.4296028966236287,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -766,15 +766,15 @@
    "post_id": "2112919830357577753",
    "asset": "GOLD",
    "latest_before": {
-    "at": "2026-12-10T09:36:51Z",
-    "price": 3785.8
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 3754.0
    },
-   "since_post_before": -0.08742919127395443,
-   "since_post_after": -0.09509461251054596,
+   "latest_after": {
+    "at": "2026-12-11T21:59:55Z",
+    "price": 3743.7
+   },
+   "since_post_before": -0.09509461251054596,
+   "since_post_after": -0.09757743762805837,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -783,15 +783,15 @@
    "post_id": "2113279842636419392",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.4183703378031802,
-   "since_post_after": -0.42765198700569107,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.42765198700569107,
+   "since_post_after": -0.41083827947534257,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -800,15 +800,15 @@
    "post_id": "2113602987008356795",
    "asset": "GOLD",
    "latest_before": {
-    "at": "2026-12-10T09:36:51Z",
-    "price": 3785.8
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 3754.0
    },
-   "since_post_before": -0.06301353982312485,
-   "since_post_after": -0.07088404788842806,
+   "latest_after": {
+    "at": "2026-12-11T21:59:55Z",
+    "price": 3743.7
+   },
+   "since_post_before": -0.07088404788842806,
+   "since_post_after": -0.07343330050077468,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -817,15 +817,15 @@
    "post_id": "2113613893662588966",
    "asset": "SILVER",
    "latest_before": {
-    "at": "2026-12-10T09:36:40Z",
-    "price": 45.27
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:28Z",
     "price": 44.145
    },
-   "since_post_before": -0.15917533432392272,
-   "since_post_after": -0.18007057949479943,
+   "latest_after": {
+    "at": "2026-12-11T21:59:59Z",
+    "price": 43.682
+   },
+   "since_post_before": -0.18007057949479943,
+   "since_post_after": -0.1886701337295691,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -834,15 +834,15 @@
    "post_id": "2114492799794254164",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.40583194195080996,
-   "since_post_after": -0.41531367894015137,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.41531367894015137,
+   "since_post_after": -0.39813751238395945,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -851,15 +851,15 @@
    "post_id": "2115550350832996432",
    "asset": "XYZ:AAPL",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 348.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 340.62
    },
-   "since_post_before": 0.01004237534103436,
-   "since_post_after": -0.011377488825680682,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 340.51
+   },
+   "since_post_before": -0.011377488825680682,
+   "since_post_after": -0.011696755093748235,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -868,15 +868,15 @@
    "post_id": "2115823513915290059",
    "asset": "BTC",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 47625.0
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 46865.0
    },
-   "since_post_before": -0.41763072982578076,
-   "since_post_after": -0.42692418169627744,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 48241.74
+   },
+   "since_post_before": -0.42692418169627744,
+   "since_post_after": -0.4100890936328727,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -885,15 +885,15 @@
    "post_id": "2115966476817739790",
    "asset": "XMR",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 344.62
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 343.79
    },
-   "since_post_before": -0.44731693235397885,
-   "since_post_after": -0.44864804182570484,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 340.37
+   },
+   "since_post_before": -0.44864804182570484,
+   "since_post_after": -0.4541328543477563,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -902,15 +902,15 @@
    "post_id": "2115966476817739790",
    "asset": "XRP",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 0.7986
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 0.7822
    },
-   "since_post_before": -0.3479219400669551,
-   "since_post_after": -0.36131297460602596,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 0.788
+   },
+   "since_post_before": -0.36131297460602596,
+   "since_post_after": -0.356577120927574,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -919,15 +919,15 @@
    "post_id": "2116091851086393720",
    "asset": "INJ",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 5.303
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 4.839
    },
-   "since_post_before": -0.2669339231407244,
-   "since_post_after": -0.33107547691457007,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 4.89
+   },
+   "since_post_before": -0.33107547691457007,
+   "since_post_after": -0.32402543544373796,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -936,15 +936,15 @@
    "post_id": "2116199680157647216",
    "asset": "GOLD",
    "latest_before": {
-    "at": "2026-12-10T09:36:51Z",
-    "price": 3785.8
-   },
-   "latest_after": {
     "at": "2026-12-11T10:46:34Z",
     "price": 3754.0
    },
-   "since_post_before": -0.030698722380111065,
-   "since_post_after": -0.03884066876616221,
+   "latest_after": {
+    "at": "2026-12-11T21:59:55Z",
+    "price": 3743.7
+   },
+   "since_post_before": -0.03884066876616221,
+   "since_post_after": -0.0414778400798832,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -953,15 +953,15 @@
    "post_id": "2116203980111933911",
    "asset": "STOCKS",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 724.75
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 703.5
    },
-   "since_post_before": -0.043310100850097566,
-   "since_post_after": -0.07136068430223341,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 705.29
+   },
+   "since_post_before": -0.07136068430223341,
+   "since_post_after": -0.06899783515497115,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -970,15 +970,15 @@
    "post_id": "2116304617047007308",
    "asset": "SOXL",
    "latest_before": {
-    "at": "2026-12-09T21:00:00Z",
-    "price": 36.05
-   },
-   "latest_after": {
     "at": "2026-12-10T21:00:00Z",
     "price": 30.56
    },
-   "since_post_before": -0.5462269494618919,
-   "since_post_after": -0.6153313613191516,
+   "latest_after": {
+    "at": "2026-12-11T21:00:00Z",
+    "price": 33.73
+   },
+   "since_post_before": -0.6153313613191516,
+   "since_post_after": -0.5754295424507521,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -987,15 +987,15 @@
    "post_id": "2116433840499790164",
    "asset": "ETH",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 1454.81
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 1454.4
    },
-   "since_post_before": -0.351700504447336,
-   "since_post_after": -0.35188321063795647,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 1484.98
+   },
+   "since_post_before": -0.35188321063795647,
+   "since_post_after": -0.3382560025667991,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -1004,15 +1004,15 @@
    "post_id": "2116433840499790164",
    "asset": "HYPE",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 62.63
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 59.22
    },
-   "since_post_before": -0.29047241418375436,
-   "since_post_after": -0.3291038858049167,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 61.07
+   },
+   "since_post_before": -0.3291038858049167,
+   "since_post_after": -0.30814546278463806,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -1021,15 +1021,15 @@
    "post_id": "2116898993435463783",
    "asset": "HYPE",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 62.63
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 59.22
    },
-   "since_post_before": -0.2889418710263396,
-   "since_post_after": -0.3276566757493188,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 61.07
+   },
+   "since_post_before": -0.3276566757493188,
+   "since_post_after": -0.30665304268846505,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -1038,15 +1038,15 @@
    "post_id": "2116898993435463783",
    "asset": "LIT",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 2.0001
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 1.9537
    },
-   "since_post_before": -0.3850198321188082,
-   "since_post_after": -0.39928665867232416,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 2.1095
+   },
+   "since_post_before": -0.39928665867232416,
+   "since_post_after": -0.3513820988223718,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -1055,15 +1055,15 @@
    "post_id": "2118181656398090718",
    "asset": "KNTQ",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 0.19336
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 0.17405
    },
-   "since_post_before": -0.5790848534981932,
-   "since_post_after": -0.621119770124951,
+   "latest_after": {
+    "at": "2026-12-13T09:00:00Z",
+    "price": 0.1781
+   },
+   "since_post_before": -0.621119770124951,
+   "since_post_after": -0.612303539553311,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   },
@@ -1072,15 +1072,15 @@
    "post_id": "2118181656398090718",
    "asset": "NEST",
    "latest_before": {
-    "at": "2026-12-10T09:00:00Z",
-    "price": 0.00857635945065843
-   },
-   "latest_after": {
     "at": "2026-12-11T10:00:00Z",
     "price": 0.00839864151174572
    },
-   "since_post_before": -0.6771593859288572,
-   "since_post_after": -0.6838492371250582,
+   "latest_after": {
+    "at": "2026-12-13T08:00:00Z",
+    "price": 0.008922614482687798
+   },
+   "since_post_before": -0.6838492371250582,
+   "since_post_after": -0.6641252788804402,
    "horizons_filled": [],
    "status": "resolved -> resolved"
   }
