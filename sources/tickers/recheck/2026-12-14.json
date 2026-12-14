@@ -1,0 +1,1780 @@
+{
+ "schema": "quanty.ticker_recheck.v1",
+ "checked_at": "2026-12-14T09:35:16Z",
+ "calls": [
+  {
+   "what": "binance exchangeInfo",
+   "url": "https://data-api.binance.vision/api/v3/exchangeInfo?permissions=SPOT",
+   "sha256": "0811bd0321ab4662b7a0c174180ea35b1c1aefe3a95b4197aeefa0e824d4ff09",
+   "at": "2026-12-14T09:35:19Z"
+  },
+  {
+   "what": "binance prices",
+   "url": "https://data-api.binance.vision/api/v3/ticker/price",
+   "sha256": "b651afce0485451b235f1aff3a1aced3e11342cd49ee1248b570c924471fe332",
+   "at": "2026-12-14T09:35:20Z"
+  },
+  {
+   "what": "hyperliquid meta + allMids",
+   "sha256": "6d59c623691d8771ec8082fa4412ae555bee7da58dccaee64a9ccce0084bc849",
+   "at": "2026-12-14T09:35:21Z"
+  },
+  {
+   "what": "hyperliquid spotMetaAndAssetCtxs",
+   "sha256": "044b9c91b8171666cef6920de45fcdc7e2966f48fd79ff2f614980cfc854f9d3",
+   "at": "2026-12-14T09:35:21Z"
+  },
+  {
+   "what": "okx instruments",
+   "url": "https://www.okx.com/api/v5/public/instruments?instType=SPOT",
+   "sha256": "3a629a87d996767872e62f1479807225d64a4b66af596234b425025fe213e1ef",
+   "at": "2026-12-14T09:35:21Z"
+  },
+  {
+   "what": "okx tickers",
+   "url": "https://www.okx.com/api/v5/market/tickers?instType=SPOT",
+   "sha256": "c3b07c95a030c05feed3d65273afca0669e3418021779f9fed4f9a03fef851ea",
+   "at": "2026-12-14T09:35:22Z"
+  },
+  {
+   "what": "gate currency pairs",
+   "url": "https://api.gateio.ws/api/v4/spot/currency_pairs",
+   "sha256": "a23da8d176342f0bea88c243a134281ba752eabfde701e75fda8d48f4327d359",
+   "at": "2026-12-14T09:35:23Z"
+  },
+  {
+   "what": "gate tickers",
+   "url": "https://api.gateio.ws/api/v4/spot/tickers",
+   "sha256": "39cfd914b13c5d1a122be33f5a1c4a42f51102002925bd0cd64adf7710065b94",
+   "at": "2026-12-14T09:35:25Z"
+  },
+  {
+   "what": "coingecko prices 1",
+   "url": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&per_page=250&ids=aave,aerodrome-finance,aixbt,algorand,altlayer,apecoin,apex-token-2,aptos,arbitrum,arweave,aster-2,avalanche-2,avantis,axie-infinity,aztec,babylon,based-brett,beldex,berachain-bera,big-time,binancecoin,bio-protocol,bitcoin,bitcoin-cash,bitcoin-cash-sv,bittensor,bittorrent,bitway,blockstack,blur,bonk,book-of-meme,canton-network,cardano,cash-cat,celestia,celo,chainlink,chip-2,compound-governance-token,conflux-token,connect-token-wct,constitutiondao,cosmos,crypto-com-chain,curve-dao-token,dash,derive,dogecoin,dogwifcoin,doublezero,dydx-chain,eigenlayer,endurance,ethena,ether-fi,ethereum,ethereum-classic,ethereum-name-service,falcon-finance-ff,fartcoin,fetch-ai,filecoin,flare-networks,floki,gala,gas,gatechain-token,gmx,grass,havven,hedera-hashgraph,hemi,htx-dao,hyperlane,hyperliquid,immutable-x,initia,injective-protocol,internet-computer,io,iota,jito-governance-token,jupiter-exchange-solana,just,kaito,kaspa,kinetiq,kite-2,layerzero,leo-token,lido-dao,lighter,linea,litecoin,magic-eden,manta-network,mantle,megaeth,melania-meme,memecore,merlin-chain,meteora,midnight-3,mina-protocol,monad,monero,moo-deng,morpho,movement,near,neiro-3,neo,nest-2,nexo,nexpace,nillion,notcoin,official-trump,okb,ondo-finance,optimism,ordinals,pancakeswap-token,peanut-the-squirrel,pearl-2,pendle,pepe,pi-network,plasma,polkadot,polygon-ecosystem-token,polymesh,pons,popcat,pudgy-penguins,pump-fun,purr-2,pyth-network,quant-network,rain,raydium,render-token,renzo,reserve-rights-token,ripple,seeker,sei-network,shiba-inu,sky,solana,sonic-3,stable-2,starknet,stellar,stepn,succinct,sui,sun-token,superfarm,sushi,syrup,tellor,tensor,terra-luna,the-open-network,the-sandbox,thorchain,tron,turbo,uma,unibase,uniswap,useless-3,usual,vechain,venice-token,virtual-protocol,world-liberty-financial,worldcoin-wld,wormhole,xdce-crowd-sale,yield-guild-games,zcash,zencash,zero-gravity,zetachain,zksync,zora",
+   "sha256": "b9a3b628a3fc137513186eed571d59aee17d7075d41afdb73fe7ae785b6332a0",
+   "at": "2026-12-14T09:35:31Z"
+  },
+  {
+   "what": "geckoterminal pool hyperevm:0x535f30f50ebda33575242c38b976e681d13db6fa",
+   "sha256": "d47ab9966d85bcf179052ff98bd47cf07af53bf04ae206aa8e6cd29b670f45c1",
+   "at": "2026-12-14T09:35:31Z"
+  }
+ ],
+ "rule": {
+  "tolerance": 0.05,
+  "venue_swapped": false
+ },
+ "counts": {
+  "checked": 189,
+  "ok": 189,
+  "flagged": 0,
+  "recovered": 0,
+  "not_checked": 0
+ },
+ "unreachable_venues": [],
+ "flagged": {},
+ "recovered": [],
+ "results": {
+  "0G": {
+   "venue": "binance:0GUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002773,
+   "venue_price": 0.0781,
+   "coin_price": 0.077884,
+   "rank_now": 380
+  },
+  "2Z": {
+   "venue": "binance:2ZUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -8e-06,
+   "venue_price": 0.01309,
+   "coin_price": 0.0130901,
+   "rank_now": 288
+  },
+  "AAVE": {
+   "venue": "binance:AAVEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001896,
+   "venue_price": 89.85,
+   "coin_price": 89.68,
+   "rank_now": 53
+  },
+  "ACE": {
+   "venue": "binance:ACEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001153,
+   "venue_price": 0.0712,
+   "coin_price": 0.071118,
+   "rank_now": 1150
+  },
+  "ADA": {
+   "venue": "binance:ADAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000615,
+   "venue_price": 0.1236,
+   "coin_price": 0.123524,
+   "rank_now": 19
+  },
+  "AERO": {
+   "venue": "binance:AEROUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001638,
+   "venue_price": 0.3381,
+   "coin_price": 0.337547,
+   "rank_now": 342
+  },
+  "AIXBT": {
+   "venue": "binance:AIXBTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000529,
+   "venue_price": 0.00986,
+   "coin_price": 0.00985479,
+   "rank_now": 1051
+  },
+  "ALGO": {
+   "venue": "binance:ALGOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001785,
+   "venue_price": 0.0954,
+   "coin_price": 0.09523,
+   "rank_now": 67
+  },
+  "ALT": {
+   "venue": "binance:ALTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002665,
+   "venue_price": 0.00365,
+   "coin_price": 0.0036403,
+   "rank_now": 546
+  },
+  "APE": {
+   "venue": "binance:APEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000989,
+   "venue_price": 0.049,
+   "coin_price": 0.0489516,
+   "rank_now": 381
+  },
+  "APEX": {
+   "venue": "hyperliquid:APEX",
+   "ok": true,
+   "why": null,
+   "diff": -0.002604,
+   "venue_price": 0.14017,
+   "coin_price": 0.140536,
+   "rank_now": 659
+  },
+  "APT": {
+   "venue": "binance:APTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001908,
+   "venue_price": 0.3334,
+   "coin_price": 0.332765,
+   "rank_now": 115
+  },
+  "AR": {
+   "venue": "binance:ARUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.005759,
+   "venue_price": 1.921,
+   "coin_price": 1.91,
+   "rank_now": 194
+  },
+  "ARB": {
+   "venue": "binance:ARBUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001282,
+   "venue_price": 0.1023,
+   "coin_price": 0.102169,
+   "rank_now": 77
+  },
+  "ASTER": {
+   "venue": "binance:ASTERUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000554,
+   "venue_price": 0.3917,
+   "coin_price": 0.391483,
+   "rank_now": 64
+  },
+  "ATOM": {
+   "venue": "binance:ATOMUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000113,
+   "venue_price": 0.985,
+   "coin_price": 0.984889,
+   "rank_now": 89
+  },
+  "AVAX": {
+   "venue": "binance:AVAXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 5.7,
+   "coin_price": 5.7,
+   "rank_now": 29
+  },
+  "AVNT": {
+   "venue": "binance:AVNTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001342,
+   "venue_price": 0.0515,
+   "coin_price": 0.051431,
+   "rank_now": 687
+  },
+  "AXS": {
+   "venue": "binance:AXSUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002311,
+   "venue_price": 0.51,
+   "coin_price": 0.508824,
+   "rank_now": 240
+  },
+  "AZTEC": {
+   "venue": "hyperliquid:AZTEC",
+   "ok": true,
+   "why": null,
+   "diff": -0.00017,
+   "venue_price": 0.008472,
+   "coin_price": 0.00847344,
+   "rank_now": 469
+  },
+  "BABY": {
+   "venue": "binance:BABYUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001572,
+   "venue_price": 0.00479,
+   "coin_price": 0.00479754,
+   "rank_now": 570
+  },
+  "BCH": {
+   "venue": "binance:BCHUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000753,
+   "venue_price": 186.1,
+   "coin_price": 185.96,
+   "rank_now": 22
+  },
+  "BDX": {
+   "venue": "gate:BDX_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.032651,
+   "venue_price": 0.07097,
+   "coin_price": 0.068726,
+   "rank_now": 88
+  },
+  "BERA": {
+   "venue": "binance:BERAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001465,
+   "venue_price": 0.0668,
+   "coin_price": 0.066898,
+   "rank_now": 592
+  },
+  "BIGTIME": {
+   "venue": "binance:BIGTIMEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000818,
+   "venue_price": 0.00399,
+   "coin_price": 0.00398674,
+   "rank_now": 920
+  },
+  "BIO": {
+   "venue": "binance:BIOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001158,
+   "venue_price": 0.01214,
+   "coin_price": 0.01215408,
+   "rank_now": 580
+  },
+  "BLUR": {
+   "venue": "binance:BLURUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001637,
+   "venue_price": 0.00325,
+   "coin_price": 0.00325533,
+   "rank_now": 1069
+  },
+  "BNB": {
+   "venue": "binance:BNBUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000158,
+   "venue_price": 444.3,
+   "coin_price": 444.23,
+   "rank_now": 5
+  },
+  "BOME": {
+   "venue": "binance:BOMEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00301,
+   "venue_price": 0.0004099,
+   "coin_price": 0.00040867,
+   "rank_now": 550
+  },
+  "BONK": {
+   "venue": "binance:BONKUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 1.87e-06,
+   "coin_price": 1.87e-06,
+   "rank_now": 158
+  },
+  "BRETT": {
+   "venue": "hyperliquid:BRETT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003367,
+   "venue_price": 0.002631,
+   "coin_price": 0.00262217,
+   "rank_now": 581
+  },
+  "BSV": {
+   "venue": "hyperliquid:BSV",
+   "ok": true,
+   "why": null,
+   "diff": -0.001624,
+   "venue_price": 14.137,
+   "coin_price": 14.16,
+   "rank_now": 117
+  },
+  "BTC": {
+   "venue": "binance:BTCUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000289,
+   "venue_price": 46856.56,
+   "coin_price": 46843.0,
+   "rank_now": 1
+  },
+  "BTT": {
+   "venue": "gate:BTT_USDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000314,
+   "venue_price": 3.783e-07,
+   "coin_price": 3.78419e-07,
+   "rank_now": 104
+  },
+  "BTW": {
+   "venue": "gate:BTW_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001562,
+   "venue_price": 3.9762,
+   "coin_price": 3.97,
+   "rank_now": 28
+  },
+  "CAKE": {
+   "venue": "binance:CAKEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000714,
+   "venue_price": 1.401,
+   "coin_price": 1.4,
+   "rank_now": 91
+  },
+  "CASHCAT": {
+   "venue": "hyperliquid:CASHCAT",
+   "ok": true,
+   "why": null,
+   "diff": -0.003115,
+   "venue_price": 0.050883,
+   "coin_price": 0.051042,
+   "rank_now": 370
+  },
+  "CC": {
+   "venue": "hyperliquid:CC",
+   "ok": true,
+   "why": null,
+   "diff": 0.001693,
+   "venue_price": 0.071605,
+   "coin_price": 0.071484,
+   "rank_now": 27
+  },
+  "CELO": {
+   "venue": "binance:CELOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000598,
+   "venue_price": 0.0484,
+   "coin_price": 0.04837107,
+   "rank_now": 529
+  },
+  "CFX": {
+   "venue": "binance:CFXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.008023,
+   "venue_price": 0.02993,
+   "coin_price": 0.02969179,
+   "rank_now": 164
+  },
+  "CHIP": {
+   "venue": "binance:CHIPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002519,
+   "venue_price": 0.01866,
+   "coin_price": 0.01861312,
+   "rank_now": 451
+  },
+  "COMP": {
+   "venue": "binance:COMPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000893,
+   "venue_price": 11.21,
+   "coin_price": 11.2,
+   "rank_now": 214
+  },
+  "CRO": {
+   "venue": "okx:CRO-USDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.002683,
+   "venue_price": 0.03503,
+   "coin_price": 0.03512424,
+   "rank_now": 42
+  },
+  "CRV": {
+   "venue": "binance:CRVUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00137,
+   "venue_price": 0.1257,
+   "coin_price": 0.125528,
+   "rank_now": 142
+  },
+  "DASH": {
+   "venue": "binance:DASHUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 28.22,
+   "coin_price": 28.22,
+   "rank_now": 105
+  },
+  "DOGE": {
+   "venue": "binance:DOGEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00094,
+   "venue_price": 0.04735,
+   "coin_price": 0.04730551,
+   "rank_now": 13
+  },
+  "DOT": {
+   "venue": "binance:DOTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002336,
+   "venue_price": 0.56,
+   "coin_price": 0.558695,
+   "rank_now": 65
+  },
+  "DRV": {
+   "venue": "gate:DRV_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000558,
+   "venue_price": 0.29767,
+   "coin_price": 0.297504,
+   "rank_now": 111
+  },
+  "DYDX": {
+   "venue": "binance:DYDXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -5.4e-05,
+   "venue_price": 0.05578,
+   "coin_price": 0.055783,
+   "rank_now": 390
+  },
+  "EIGEN": {
+   "venue": "binance:EIGENUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001448,
+   "venue_price": 0.0657,
+   "coin_price": 0.065605,
+   "rank_now": 292
+  },
+  "ENA": {
+   "venue": "binance:ENAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001168,
+   "venue_price": 0.1037,
+   "coin_price": 0.103579,
+   "rank_now": 52
+  },
+  "ENS": {
+   "venue": "binance:ENSUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 2.88,
+   "coin_price": 2.88,
+   "rank_now": 199
+  },
+  "ETC": {
+   "venue": "binance:ETCUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002088,
+   "venue_price": 4.8,
+   "coin_price": 4.79,
+   "rank_now": 72
+  },
+  "ETH": {
+   "venue": "binance:ETHUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000759,
+   "venue_price": 1463.61,
+   "coin_price": 1462.5,
+   "rank_now": 2
+  },
+  "ETHFI": {
+   "venue": "binance:ETHFIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001645,
+   "venue_price": 0.3555,
+   "coin_price": 0.354916,
+   "rank_now": 106
+  },
+  "FARTCOIN": {
+   "venue": "hyperliquid:FARTCOIN",
+   "ok": true,
+   "why": null,
+   "diff": 0.001457,
+   "venue_price": 0.05843,
+   "coin_price": 0.058345,
+   "rank_now": 334
+  },
+  "FET": {
+   "venue": "binance:FETUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000728,
+   "venue_price": 0.0852,
+   "coin_price": 0.085138,
+   "rank_now": 144
+  },
+  "FF": {
+   "venue": "binance:FFUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002745,
+   "venue_price": 0.04026,
+   "coin_price": 0.04014978,
+   "rank_now": 170
+  },
+  "FIL": {
+   "venue": "binance:FILUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0024,
+   "venue_price": 0.4014,
+   "coin_price": 0.400439,
+   "rank_now": 107
+  },
+  "FLOKI": {
+   "venue": "binance:FLOKIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 1.415e-05,
+   "coin_price": 1.415e-05,
+   "rank_now": 182
+  },
+  "FLR": {
+   "venue": "okx:FLR-USDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001537,
+   "venue_price": 0.004229,
+   "coin_price": 0.00423551,
+   "rank_now": 102
+  },
+  "GALA": {
+   "venue": "binance:GALAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00132,
+   "venue_price": 0.001115,
+   "coin_price": 0.00111353,
+   "rank_now": 335
+  },
+  "GAS": {
+   "venue": "binance:GASUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001531,
+   "venue_price": 0.859,
+   "coin_price": 0.860317,
+   "rank_now": 343
+  },
+  "GMT": {
+   "venue": "binance:GMTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.01762,
+   "venue_price": 0.00435,
+   "coin_price": 0.00442802,
+   "rank_now": 868
+  },
+  "GMX": {
+   "venue": "binance:GMXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001458,
+   "venue_price": 6.87,
+   "coin_price": 6.86,
+   "rank_now": 283
+  },
+  "GRAM": {
+   "venue": "binance:GRAMUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000199,
+   "venue_price": 0.764,
+   "coin_price": 0.763848,
+   "rank_now": 37
+  },
+  "GRASS": {
+   "venue": "hyperliquid:GRASS",
+   "ok": true,
+   "why": null,
+   "diff": 0.00214,
+   "venue_price": 0.31195,
+   "coin_price": 0.311284,
+   "rank_now": 128
+  },
+  "GT": {
+   "venue": "gate:GT_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003257,
+   "venue_price": 6.16,
+   "coin_price": 6.14,
+   "rank_now": 76
+  },
+  "HBAR": {
+   "venue": "binance:HBARUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002061,
+   "venue_price": 0.04784,
+   "coin_price": 0.04774162,
+   "rank_now": 38
+  },
+  "HEMI": {
+   "venue": "binance:HEMIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000573,
+   "venue_price": 0.00241,
+   "coin_price": 0.00240862,
+   "rank_now": 1006
+  },
+  "HTX": {
+   "venue": "gate:HTX_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 1.32e-06,
+   "coin_price": 1.32e-06,
+   "rank_now": 59
+  },
+  "HYPE": {
+   "venue": "binance:HYPEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003435,
+   "venue_price": 61.34,
+   "coin_price": 61.13,
+   "rank_now": 10
+  },
+  "HYPER": {
+   "venue": "binance:HYPERUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.002874,
+   "venue_price": 0.0317,
+   "coin_price": 0.03179137,
+   "rank_now": 991
+  },
+  "ICP": {
+   "venue": "binance:ICPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003401,
+   "venue_price": 1.475,
+   "coin_price": 1.47,
+   "rank_now": 70
+  },
+  "IMX": {
+   "venue": "binance:IMXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000924,
+   "venue_price": 0.0704,
+   "coin_price": 0.070335,
+   "rank_now": 310
+  },
+  "INIT": {
+   "venue": "binance:INITUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.005426,
+   "venue_price": 0.14434,
+   "coin_price": 0.143561,
+   "rank_now": 498
+  },
+  "INJ": {
+   "venue": "binance:INJUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001867,
+   "venue_price": 4.829,
+   "coin_price": 4.82,
+   "rank_now": 98
+  },
+  "IO": {
+   "venue": "binance:IOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002063,
+   "venue_price": 0.0714,
+   "coin_price": 0.071253,
+   "rank_now": 500
+  },
+  "IOTA": {
+   "venue": "binance:IOTAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000927,
+   "venue_price": 0.025,
+   "coin_price": 0.02497684,
+   "rank_now": 201
+  },
+  "JST": {
+   "venue": "binance:JSTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000843,
+   "venue_price": 0.15202,
+   "coin_price": 0.151892,
+   "rank_now": 57
+  },
+  "JTO": {
+   "venue": "binance:JTOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002896,
+   "venue_price": 0.1579,
+   "coin_price": 0.157444,
+   "rank_now": 247
+  },
+  "JUP": {
+   "venue": "binance:JUPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001496,
+   "venue_price": 0.2001,
+   "coin_price": 0.199801,
+   "rank_now": 81
+  },
+  "KAITO": {
+   "venue": "binance:KAITOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00294,
+   "venue_price": 0.1136,
+   "coin_price": 0.113267,
+   "rank_now": 557
+  },
+  "KAS": {
+   "venue": "hyperliquid:KAS",
+   "ok": true,
+   "why": null,
+   "diff": -0.00053,
+   "venue_price": 0.023952,
+   "coin_price": 0.02396469,
+   "rank_now": 80
+  },
+  "KITE": {
+   "venue": "binance:KITEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.004027,
+   "venue_price": 0.069,
+   "coin_price": 0.069279,
+   "rank_now": 157
+  },
+  "KNTQ": {
+   "venue": "hlspot:@334",
+   "ok": true,
+   "why": null,
+   "diff": 0.00342,
+   "venue_price": 0.16929,
+   "coin_price": 0.168713,
+   "rank_now": 311
+  },
+  "LDO": {
+   "venue": "binance:LDOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00161,
+   "venue_price": 0.1872,
+   "coin_price": 0.186899,
+   "rank_now": 168
+  },
+  "LEO": {
+   "venue": "okx:LEO-USDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000105,
+   "venue_price": 9.509,
+   "coin_price": 9.51,
+   "rank_now": 12
+  },
+  "LINEA": {
+   "venue": "binance:LINEAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.004036,
+   "venue_price": 0.001781,
+   "coin_price": 0.00177384,
+   "rank_now": 408
+  },
+  "LINK": {
+   "venue": "binance:LINKUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000417,
+   "venue_price": 7.203,
+   "coin_price": 7.2,
+   "rank_now": 17
+  },
+  "LIT": {
+   "venue": "hyperliquid:LIT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002571,
+   "venue_price": 2.1054,
+   "coin_price": 2.1,
+   "rank_now": 92
+  },
+  "LTC": {
+   "venue": "binance:LTCUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 39.29,
+   "coin_price": 39.29,
+   "rank_now": 24
+  },
+  "LUNC": {
+   "venue": "binance:LUNCUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 3.812e-05,
+   "coin_price": 3.812e-05,
+   "rank_now": 135
+  },
+  "M": {
+   "venue": "gate:M_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002559,
+   "venue_price": 0.5489,
+   "coin_price": 0.547499,
+   "rank_now": 56
+  },
+  "MANTA": {
+   "venue": "binance:MANTAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000559,
+   "venue_price": 0.02916,
+   "coin_price": 0.0291763,
+   "rank_now": 857
+  },
+  "ME": {
+   "venue": "binance:MEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001517,
+   "venue_price": 0.02745,
+   "coin_price": 0.02740843,
+   "rank_now": 758
+  },
+  "MEGA": {
+   "venue": "binance:MEGAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001281,
+   "venue_price": 0.03839,
+   "coin_price": 0.03834088,
+   "rank_now": 412
+  },
+  "MELANIA": {
+   "venue": "hyperliquid:MELANIA",
+   "ok": true,
+   "why": null,
+   "diff": 0.000823,
+   "venue_price": 0.04435,
+   "coin_price": 0.04431351,
+   "rank_now": 403
+  },
+  "MERL": {
+   "venue": "hyperliquid:MERL",
+   "ok": true,
+   "why": null,
+   "diff": -0.000736,
+   "venue_price": 0.025444,
+   "coin_price": 0.02546275,
+   "rank_now": 447
+  },
+  "MET": {
+   "venue": "binance:METUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001893,
+   "venue_price": 0.1567,
+   "coin_price": 0.156404,
+   "rank_now": 239
+  },
+  "MINA": {
+   "venue": "binance:MINAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000423,
+   "venue_price": 0.0373,
+   "coin_price": 0.03731579,
+   "rank_now": 387
+  },
+  "MNT": {
+   "venue": "hyperliquid:MNT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001314,
+   "venue_price": 0.2225,
+   "coin_price": 0.222208,
+   "rank_now": 74
+  },
+  "MON": {
+   "venue": "hyperliquid:MON",
+   "ok": true,
+   "why": null,
+   "diff": 0.002171,
+   "venue_price": 0.007424,
+   "coin_price": 0.00740792,
+   "rank_now": 146
+  },
+  "MOODENG": {
+   "venue": "hyperliquid:MOODENG",
+   "ok": true,
+   "why": null,
+   "diff": 0.001045,
+   "venue_price": 0.024433,
+   "coin_price": 0.02440749,
+   "rank_now": 616
+  },
+  "MORPHO": {
+   "venue": "binance:MORPHOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002963,
+   "venue_price": 1.354,
+   "coin_price": 1.35,
+   "rank_now": 66
+  },
+  "MOVE": {
+   "venue": "binance:MOVEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000532,
+   "venue_price": 0.003629,
+   "coin_price": 0.00362707,
+   "rank_now": 737
+  },
+  "NEAR": {
+   "venue": "binance:NEARUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 2.5,
+   "coin_price": 2.5,
+   "rank_now": 23
+  },
+  "NEIRO": {
+   "venue": "binance:NEIROUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002141,
+   "venue_price": 3.745e-05,
+   "coin_price": 3.737e-05,
+   "rank_now": 809
+  },
+  "NEO": {
+   "venue": "binance:NEOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002985,
+   "venue_price": 1.344,
+   "coin_price": 1.34,
+   "rank_now": 231
+  },
+  "NEST": {
+   "venue": "dex:hyperevm:0x535f30f50ebda33575242c38b976e681d13db6fa",
+   "ok": true,
+   "why": null,
+   "diff": 0.002933,
+   "venue_price": 0.00885279902847913,
+   "coin_price": 0.00882691,
+   "rank_now": 1793
+  },
+  "NEXO": {
+   "venue": "binance:NEXOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000137,
+   "venue_price": 0.517,
+   "coin_price": 0.517071,
+   "rank_now": 94
+  },
+  "NIGHT": {
+   "venue": "binance:NIGHTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000676,
+   "venue_price": 0.03779,
+   "coin_price": 0.03776447,
+   "rank_now": 84
+  },
+  "NIL": {
+   "venue": "binance:NILUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002249,
+   "venue_price": 0.0356,
+   "coin_price": 0.03552011,
+   "rank_now": 697
+  },
+  "NOT": {
+   "venue": "binance:NOTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003258,
+   "venue_price": 0.000234,
+   "coin_price": 0.00023324,
+   "rank_now": 634
+  },
+  "NXPC": {
+   "venue": "binance:NXPCUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000194,
+   "venue_price": 0.0978,
+   "coin_price": 0.097819,
+   "rank_now": 660
+  },
+  "OKB": {
+   "venue": "okx:OKB-USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001808,
+   "venue_price": 83.11,
+   "coin_price": 82.96,
+   "rank_now": 43
+  },
+  "ONDO": {
+   "venue": "binance:ONDOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000183,
+   "venue_price": 0.2136,
+   "coin_price": 0.213561,
+   "rank_now": 62
+  },
+  "OP": {
+   "venue": "binance:OPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002932,
+   "venue_price": 0.0626,
+   "coin_price": 0.062417,
+   "rank_now": 177
+  },
+  "ORDI": {
+   "venue": "binance:ORDIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002404,
+   "venue_price": 2.085,
+   "coin_price": 2.08,
+   "rank_now": 405
+  },
+  "PEARL": {
+   "venue": "gate:PEARL_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001656,
+   "venue_price": 1.5726,
+   "coin_price": 1.57,
+   "rank_now": 83
+  },
+  "PENDLE": {
+   "venue": "binance:PENDLEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001176,
+   "venue_price": 0.939,
+   "coin_price": 0.937897,
+   "rank_now": 161
+  },
+  "PENGU": {
+   "venue": "binance:PENGUUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000914,
+   "venue_price": 0.003199,
+   "coin_price": 0.00319608,
+   "rank_now": 141
+  },
+  "PEOPLE": {
+   "venue": "binance:PEOPLEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.002577,
+   "venue_price": 0.00406,
+   "coin_price": 0.00407049,
+   "rank_now": 690
+  },
+  "PEPE": {
+   "venue": "binance:PEPEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002747,
+   "venue_price": 3.65e-06,
+   "coin_price": 3.64e-06,
+   "rank_now": 49
+  },
+  "PI": {
+   "venue": "okx:PI-USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002809,
+   "venue_price": 0.06354,
+   "coin_price": 0.063362,
+   "rank_now": 75
+  },
+  "PNUT": {
+   "venue": "binance:PNUTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00267,
+   "venue_price": 0.0226,
+   "coin_price": 0.02253981,
+   "rank_now": 651
+  },
+  "POL": {
+   "venue": "binance:POLUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001455,
+   "venue_price": 0.06126,
+   "coin_price": 0.061171,
+   "rank_now": 82
+  },
+  "POLYX": {
+   "venue": "binance:POLYXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000814,
+   "venue_price": 0.02154,
+   "coin_price": 0.02155754,
+   "rank_now": 536
+  },
+  "PONS": {
+   "venue": "hyperliquid:PONS",
+   "ok": true,
+   "why": null,
+   "diff": 0.000548,
+   "venue_price": 0.14065,
+   "coin_price": 0.140573,
+   "rank_now": 233
+  },
+  "POPCAT": {
+   "venue": "hyperliquid:POPCAT",
+   "ok": true,
+   "why": null,
+   "diff": -9.9e-05,
+   "venue_price": 0.024182,
+   "coin_price": 0.02418439,
+   "rank_now": 627
+  },
+  "PROVE": {
+   "venue": "binance:PROVEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000999,
+   "venue_price": 0.0952,
+   "coin_price": 0.095105,
+   "rank_now": 727
+  },
+  "PUMP": {
+   "venue": "binance:PUMPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001753,
+   "venue_price": 0.002457,
+   "coin_price": 0.0024527,
+   "rank_now": 69
+  },
+  "PURR": {
+   "venue": "hyperliquid:PURR",
+   "ok": true,
+   "why": null,
+   "diff": -0.007281,
+   "venue_price": 0.055358,
+   "coin_price": 0.055764,
+   "rank_now": 482
+  },
+  "PYTH": {
+   "venue": "binance:PYTHUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002313,
+   "venue_price": 0.0418,
+   "coin_price": 0.04170356,
+   "rank_now": 109
+  },
+  "QNT": {
+   "venue": "binance:QNTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001714,
+   "venue_price": 116.91,
+   "coin_price": 116.71,
+   "rank_now": 46
+  },
+  "RAIN": {
+   "venue": "gate:RAIN_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00297,
+   "venue_price": 0.001702,
+   "coin_price": 0.00169696,
+   "rank_now": 58
+  },
+  "RAY": {
+   "venue": "binance:RAYUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000364,
+   "venue_price": 1.1004,
+   "coin_price": 1.1,
+   "rank_now": 116
+  },
+  "RENDER": {
+   "venue": "binance:RENDERUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 1.052,
+   "coin_price": 1.052,
+   "rank_now": 86
+  },
+  "REZ": {
+   "venue": "binance:REZUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000778,
+   "venue_price": 0.002444,
+   "coin_price": 0.0024421,
+   "rank_now": 646
+  },
+  "RSR": {
+   "venue": "binance:RSRUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002854,
+   "venue_price": 0.001019,
+   "coin_price": 0.0010161,
+   "rank_now": 312
+  },
+  "RUNE": {
+   "venue": "binance:RUNEUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000529,
+   "venue_price": 0.431,
+   "coin_price": 0.430772,
+   "rank_now": 179
+  },
+  "S": {
+   "venue": "binance:SUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000325,
+   "venue_price": 0.02416,
+   "coin_price": 0.02416785,
+   "rank_now": 220
+  },
+  "SAND": {
+   "venue": "binance:SANDUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000713,
+   "venue_price": 0.02788,
+   "coin_price": 0.02786013,
+   "rank_now": 258
+  },
+  "SEI": {
+   "venue": "binance:SEIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001107,
+   "venue_price": 0.02993,
+   "coin_price": 0.02989691,
+   "rank_now": 140
+  },
+  "SHIB": {
+   "venue": "binance:SHIBUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 3.25e-06,
+   "coin_price": 3.25e-06,
+   "rank_now": 41
+  },
+  "SKR": {
+   "venue": "hyperliquid:SKR",
+   "ok": true,
+   "why": null,
+   "diff": 0.002562,
+   "venue_price": 0.008393,
+   "coin_price": 0.00837155,
+   "rank_now": 315
+  },
+  "SKY": {
+   "venue": "binance:SKYUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.001287,
+   "venue_price": 0.04317,
+   "coin_price": 0.04322562,
+   "rank_now": 63
+  },
+  "SNX": {
+   "venue": "binance:SNXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001555,
+   "venue_price": 0.1153,
+   "coin_price": 0.115121,
+   "rank_now": 298
+  },
+  "SOL": {
+   "venue": "binance:SOLUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00035,
+   "venue_price": 57.24,
+   "coin_price": 57.22,
+   "rank_now": 7
+  },
+  "STABLE": {
+   "venue": "hyperliquid:STABLE",
+   "ok": true,
+   "why": null,
+   "diff": -0.003703,
+   "venue_price": 0.012751,
+   "coin_price": 0.01279839,
+   "rank_now": 127
+  },
+  "STRK": {
+   "venue": "binance:STRKUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.00082,
+   "venue_price": 0.03963,
+   "coin_price": 0.03966254,
+   "rank_now": 112
+  },
+  "STX": {
+   "venue": "binance:STXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003596,
+   "venue_price": 0.1962,
+   "coin_price": 0.195497,
+   "rank_now": 103
+  },
+  "SUI": {
+   "venue": "binance:SUIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000871,
+   "venue_price": 0.5757,
+   "coin_price": 0.575199,
+   "rank_now": 34
+  },
+  "SUN": {
+   "venue": "binance:SUNUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00071,
+   "venue_price": 0.01324,
+   "coin_price": 0.01323061,
+   "rank_now": 122
+  },
+  "SUPER": {
+   "venue": "binance:SUPERUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001332,
+   "venue_price": 0.0932,
+   "coin_price": 0.093076,
+   "rank_now": 321
+  },
+  "SUSHI": {
+   "venue": "binance:SUSHIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000515,
+   "venue_price": 0.1302,
+   "coin_price": 0.130133,
+   "rank_now": 450
+  },
+  "SYRUP": {
+   "venue": "binance:SYRUPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000251,
+   "venue_price": 0.0676,
+   "coin_price": 0.067617,
+   "rank_now": 264
+  },
+  "TAO": {
+   "venue": "binance:TAOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001684,
+   "venue_price": 148.7,
+   "coin_price": 148.45,
+   "rank_now": 44
+  },
+  "TIA": {
+   "venue": "binance:TIAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.004192,
+   "venue_price": 0.2417,
+   "coin_price": 0.240691,
+   "rank_now": 126
+  },
+  "TNSR": {
+   "venue": "binance:TNSRUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.002658,
+   "venue_price": 0.0145,
+   "coin_price": 0.01453864,
+   "rank_now": 988
+  },
+  "TRB": {
+   "venue": "binance:TRBUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.0,
+   "venue_price": 12.06,
+   "coin_price": 12.06,
+   "rank_now": 473
+  },
+  "TRUMP": {
+   "venue": "binance:TRUMPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002612,
+   "venue_price": 0.787,
+   "coin_price": 0.78495,
+   "rank_now": 123
+  },
+  "TRX": {
+   "venue": "binance:TRXUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001184,
+   "venue_price": 0.2782,
+   "coin_price": 0.277871,
+   "rank_now": 9
+  },
+  "TURBO": {
+   "venue": "binance:TURBOUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002748,
+   "venue_price": 0.000478,
+   "coin_price": 0.00047669,
+   "rank_now": 484
+  },
+  "UB": {
+   "venue": "gate:UB_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.003552,
+   "venue_price": 0.07205,
+   "coin_price": 0.071795,
+   "rank_now": 151
+  },
+  "UMA": {
+   "venue": "binance:UMAUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.004352,
+   "venue_price": 0.225,
+   "coin_price": 0.224025,
+   "rank_now": 681
+  },
+  "UNI": {
+   "venue": "binance:UNIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001995,
+   "venue_price": 4.018,
+   "coin_price": 4.01,
+   "rank_now": 33
+  },
+  "USELESS": {
+   "venue": "hyperliquid:USELESS",
+   "ok": true,
+   "why": null,
+   "diff": 0.002679,
+   "venue_price": 0.078975,
+   "coin_price": 0.078764,
+   "rank_now": 266
+  },
+  "USUAL": {
+   "venue": "binance:USUALUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002282,
+   "venue_price": 0.00957,
+   "coin_price": 0.00954821,
+   "rank_now": 718
+  },
+  "VET": {
+   "venue": "binance:VETUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000784,
+   "venue_price": 0.003983,
+   "coin_price": 0.00397988,
+   "rank_now": 108
+  },
+  "VIRTUAL": {
+   "venue": "binance:VIRTUALUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000952,
+   "venue_price": 0.2619,
+   "coin_price": 0.261651,
+   "rank_now": 155
+  },
+  "VVV": {
+   "venue": "hyperliquid:VVV",
+   "ok": true,
+   "why": null,
+   "diff": 0.002614,
+   "venue_price": 23.401,
+   "coin_price": 23.34,
+   "rank_now": 60
+  },
+  "W": {
+   "venue": "binance:WUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001971,
+   "venue_price": 0.0071,
+   "coin_price": 0.00708603,
+   "rank_now": 379
+  },
+  "WCT": {
+   "venue": "binance:WCTUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001376,
+   "venue_price": 0.02459,
+   "coin_price": 0.02455621,
+   "rank_now": 911
+  },
+  "WIF": {
+   "venue": "binance:WIFUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000662,
+   "venue_price": 0.1134,
+   "coin_price": 0.113325,
+   "rank_now": 212
+  },
+  "WLD": {
+   "venue": "binance:WLDUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002262,
+   "venue_price": 0.206,
+   "coin_price": 0.205535,
+   "rank_now": 71
+  },
+  "WLFI": {
+   "venue": "binance:WLFIUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.015545,
+   "venue_price": 0.0064,
+   "coin_price": 0.00650106,
+   "rank_now": 154
+  },
+  "XDC": {
+   "venue": "gate:XDC_USDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000658,
+   "venue_price": 0.02472,
+   "coin_price": 0.02470375,
+   "rank_now": 96
+  },
+  "XLM": {
+   "venue": "binance:XLMUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001172,
+   "venue_price": 0.123,
+   "coin_price": 0.122856,
+   "rank_now": 20
+  },
+  "XMR": {
+   "venue": "hyperliquid:XMR",
+   "ok": true,
+   "why": null,
+   "diff": -0.011567,
+   "venue_price": 341.8,
+   "coin_price": 345.8,
+   "rank_now": 15
+  },
+  "XPL": {
+   "venue": "binance:XPLUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000276,
+   "venue_price": 0.02622,
+   "coin_price": 0.02622723,
+   "rank_now": 189
+  },
+  "XRP": {
+   "venue": "binance:XRPUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.00044,
+   "venue_price": 0.7761,
+   "coin_price": 0.775759,
+   "rank_now": 6
+  },
+  "YGG": {
+   "venue": "binance:YGGUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001042,
+   "venue_price": 0.01847,
+   "coin_price": 0.01845077,
+   "rank_now": 782
+  },
+  "ZEC": {
+   "venue": "binance:ZECUSDT",
+   "ok": true,
+   "why": null,
+   "diff": -0.000381,
+   "venue_price": 708.1,
+   "coin_price": 708.37,
+   "rank_now": 11
+  },
+  "ZEN": {
+   "venue": "binance:ZENUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.000946,
+   "venue_price": 3.173,
+   "coin_price": 3.17,
+   "rank_now": 332
+  },
+  "ZETA": {
+   "venue": "hyperliquid:ZETA",
+   "ok": true,
+   "why": null,
+   "diff": -0.003387,
+   "venue_price": 0.0241,
+   "coin_price": 0.02418191,
+   "rank_now": 417
+  },
+  "ZK": {
+   "venue": "binance:ZKUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.001182,
+   "venue_price": 0.0058,
+   "coin_price": 0.00579315,
+   "rank_now": 301
+  },
+  "ZORA": {
+   "venue": "hyperliquid:ZORA",
+   "ok": true,
+   "why": null,
+   "diff": -0.000807,
+   "venue_price": 0.003504,
+   "coin_price": 0.00350683,
+   "rank_now": 810
+  },
+  "ZRO": {
+   "venue": "binance:ZROUSDT",
+   "ok": true,
+   "why": null,
+   "diff": 0.002596,
+   "venue_price": 0.636,
+   "coin_price": 0.634353,
+   "rank_now": 100
+  }
+ }
+}
