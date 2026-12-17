@@ -2,7 +2,7 @@
  "schema": "pf-post-signals.charts.v1",
  "record_schema": "post_price.v1",
  "records_scanned": 59,
- "prices_as_of": "2026-12-16T09:32:13Z",
+ "prices_as_of": "2026-12-17T01:49:43Z",
  "posts_drawn": 59,
  "refused": [],
  "superseded": [],
@@ -39059,6 +39059,70 @@
     [
      "2026-12-16T09:00:00Z",
      44247.45
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     43820.99
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     43736.03
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     43969.5
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     44087.45
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     43798.37
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     43445.97
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     42846.72
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     42883.94
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     42699.17
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     43400.82
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     43788.79
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     43832.99
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     43976.55
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     43916.55
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     44038.32
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     44373.33
     ]
    ],
    "posts": [
@@ -39086,10 +39150,10 @@
       "price": 103197.02
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.5712332584797507,
+     "change_since_post": -0.5700134558149063,
      "exits": {
       "1": {
        "at": "2025-11-05T16:00:00Z",
@@ -39112,7 +39176,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39145,7 +39209,7 @@
       "for_call": 0.03350871953473078
      },
      "record_file": "records/posts/1985733515221078204_BTC.json",
-     "record_sha256": "b938d590532d9a1cf64d22e0fc968e609b161ba236ae6fb9e61eb7e2c09d7844"
+     "record_sha256": "4d4d990652f097a4e5ad5703ddbc21642c0c7120957815ed32b0b2181142d39e"
     },
     {
      "schema": "post_price.v1",
@@ -39171,10 +39235,10 @@
       "price": 90927.63
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.5133772869698683,
+     "change_since_post": -0.5119928892900871,
      "exits": {
       "1": {
        "at": "2026-01-09T21:00:00Z",
@@ -39197,7 +39261,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39228,7 +39292,7 @@
       "for_call": 0.5454834795540145
      },
      "record_file": "records/posts/2009356789356314714_BTC.json",
-     "record_sha256": "316c5e7472959dbef78eee09efe4e9863f910269c15b48403c3d5ae3e03f52b0"
+     "record_sha256": "7ea6f545cb09e2a6e6813d0f19d9b1c8755584b8bb3a1c960d2d8a8bebc98123"
     },
     {
      "schema": "post_price.v1",
@@ -39254,10 +39318,10 @@
       "price": 82882.84
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.46614462052699934,
+     "change_since_post": -0.46462585017598335,
      "exits": {
       "1": {
        "at": "2026-01-31T16:00:00Z",
@@ -39280,7 +39344,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39309,7 +39373,7 @@
       "for_call": 0.5013671104899398
      },
      "record_file": "records/posts/2017256982743339269_BTC.json",
-     "record_sha256": "00a13fc12eb98c83375e24a3312d0e16c9aef3a2b768642ea11f494cf883f5d0"
+     "record_sha256": "96b7863e5055aa8e075995f70c796a16ba6fd0ec5935ed729f10a0cdad39961f"
     },
     {
      "schema": "post_price.v1",
@@ -39335,10 +39399,10 @@
       "price": 67517.36
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.34465076833572883,
+     "change_since_post": -0.3427863589453142,
      "exits": {
       "1": {
        "at": "2026-02-18T17:00:00Z",
@@ -39361,7 +39425,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39390,7 +39454,7 @@
       "for_call": 0.38788912955127397
      },
      "record_file": "records/posts/2023793838322782454_BTC.json",
-     "record_sha256": "0e9ef605902c558b2f101fd47be3c6565be6c32dc874b325a49e940bfaf15e58"
+     "record_sha256": "f1a58f86ab900530eace2ac2ecf218f2d066fff81512ed493fb2029ccdb589d3"
     },
     {
      "schema": "post_price.v1",
@@ -39416,10 +39480,10 @@
       "price": 65007.27
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.3193461285176258,
+     "change_since_post": -0.31740972971176906,
      "exits": {
       "1": {
        "at": "2026-06-04T21:00:00Z",
@@ -39442,7 +39506,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39472,7 +39536,7 @@
       "for_call": 0.3408798738971812
      },
      "record_file": "records/posts/2062277523288068152_BTC.json",
-     "record_sha256": "395923331df1a0e742e5b681b8747d90bb7f42bfb510f34a785b4cdab1679915"
+     "record_sha256": "ae84aac1876b2ab211812e73b01470d73675baebaeea37a198853c5a5a66d56f"
     },
     {
      "schema": "post_price.v1",
@@ -39498,10 +39562,10 @@
       "price": 77596.01
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.42977158232749335,
+     "change_since_post": -0.4281493339670428,
      "exits": {
       "1": {
        "at": "2026-09-02T17:00:00Z",
@@ -39524,7 +39588,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39541,7 +39605,7 @@
       "for_call": 0.12334306879954271
      },
      "record_file": "records/bobloukas/2094827036812435935_BTC.json",
-     "record_sha256": "24786b01296957b579aafe64bc28168a5a524282f3393faeb2d3a4ba003b04de"
+     "record_sha256": "4823d31e54227091d7ade2d2ae1a8d46af5425adbd6cd94d29890164ce61ca7e"
     },
     {
      "schema": "post_price.v1",
@@ -39567,10 +39631,10 @@
       "price": 80937.83
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.45331558802601957,
+     "change_since_post": -0.4517603202359144,
      "exits": {
       "1": {
        "at": "2026-09-19T15:00:00Z",
@@ -39593,7 +39657,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39610,7 +39674,7 @@
       "for_call": 0.07696166304433905
      },
      "record_file": "records/bobloukas/2100953898630443447_BTC.json",
-     "record_sha256": "a59fc8ed29df310c1c96d909dfedd6eadbc9a81774bb4fc2972ef5466c51a65f"
+     "record_sha256": "d8fb9c62261ee1dc5bc250b832df10f84700dd0881b524f31c36798888f739c8"
     },
     {
      "schema": "post_price.v1",
@@ -39636,10 +39700,10 @@
       "price": 85323.0
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.4814123975950213,
+     "change_since_post": -0.4799370626911852,
      "exits": {
       "1": {
        "at": "2026-09-22T13:00:00Z",
@@ -39662,7 +39726,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39679,7 +39743,7 @@
       "for_call": 0.021611288867011247
      },
      "record_file": "records/bobloukas/2102014028855820403_BTC.json",
-     "record_sha256": "64150b93d497fc192110a63499c3c49fb9190fab927c087cd96db4bb21b3bc43"
+     "record_sha256": "4f1bf818c1610689d71a2ee275510a55ba785f46f0800b9af6a63d0ac572a9e9"
     },
     {
      "schema": "post_price.v1",
@@ -39705,10 +39769,10 @@
       "price": 85466.35
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.482282208143907,
+     "change_since_post": -0.48080934777254436,
      "exits": {
       "1": {
        "at": "2026-09-22T14:00:00Z",
@@ -39731,7 +39795,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39748,7 +39812,7 @@
       "for_call": 0.019897772632152755
      },
      "record_file": "records/bobloukas/2102024327075877097_BTC.json",
-     "record_sha256": "7fe1a2ccd33f343b60731004cca11e29359eb97078c6a3d0b2f14dd823575ee4"
+     "record_sha256": "69e775d4d60b063af46995fc8c6b46d610fd705a1e12c6142cd973f12038482b"
     },
     {
      "schema": "post_price.v1",
@@ -39774,10 +39838,10 @@
       "price": 84202.0
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.4745083252179283,
+     "change_since_post": -0.4730133488515712,
      "exits": {
       "1": {
        "at": "2026-10-02T17:00:00Z",
@@ -39800,7 +39864,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39817,7 +39881,7 @@
       "for_call": 0.0309732547920476
      },
      "record_file": "records/bobloukas/2105699317004583026_BTC.json",
-     "record_sha256": "cf241d66594420524a1c9d1f5b19f3213b997b0a05e04cdd81ef5797319c712c"
+     "record_sha256": "8557d6ec947174d5ca7af4a045aaa9833490a37d584f1311e68709489905f922"
     },
     {
      "schema": "post_price.v1",
@@ -39843,10 +39907,10 @@
       "price": 82108.01
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.46110677874180606,
+     "change_since_post": -0.4595736761857947,
      "exits": {
       "1": {
        "at": "2026-10-16T17:00:00Z",
@@ -39869,7 +39933,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39886,7 +39950,7 @@
       "for_call": 0.03331843019944114
      },
      "record_file": "records/bobloukas/2110764348981612915_BTC.json",
-     "record_sha256": "4a1bb0cfc0c26572159ea21b8af2c77130c3b91758d4980032408b03f5e4456b"
+     "record_sha256": "728a9ecddb31da351b5d5c909dcce0c29be33ff3a17e6455cce950c1e4597699"
     },
     {
      "schema": "post_price.v1",
@@ -39912,10 +39976,10 @@
       "price": 84575.71
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.47683028614243983,
+     "change_since_post": -0.4753419155452553,
      "exits": {
       "1": {
        "at": "2026-10-22T15:00:00Z",
@@ -39938,7 +40002,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -39955,7 +40019,7 @@
       "for_call": 0.0031688767377773264
      },
      "record_file": "records/bobloukas/2112915214479798344_BTC.json",
-     "record_sha256": "6db5521715baff237033f8ab7d5f6f4b9eac52e1b52997679d401d3ed815fd91"
+     "record_sha256": "16ac2865df191c9d6406f819a8e384bd12a5f4c584378fcf9ee574232ece1b20"
     },
     {
      "schema": "post_price.v1",
@@ -39981,10 +40045,10 @@
       "price": 84575.71
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.47683028614243983,
+     "change_since_post": -0.4753419155452553,
      "exits": {
       "1": {
        "at": "2026-10-22T15:00:00Z",
@@ -40007,7 +40071,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -40024,7 +40088,7 @@
       "for_call": 0.0031688767377773264
      },
      "record_file": "records/bobloukas/2112919830357577753_BTC.json",
-     "record_sha256": "359d8ef2643101c0618d2a473a14c4c38acaa3a5844b2e4dc53670ea6701af29"
+     "record_sha256": "e490567d3a8c8e961958964d2186c5749a502764cc25d0febf3cd0129a9ad0a0"
     },
     {
      "schema": "post_price.v1",
@@ -40050,10 +40114,10 @@
       "price": 81882.0
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.45961933025573387,
+     "change_since_post": -0.4580819960430864,
      "exits": {
       "1": {
        "at": "2026-10-23T15:00:00Z",
@@ -40076,7 +40140,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -40100,7 +40164,7 @@
       "for_call": 0.0015502796707458355
      },
      "record_file": "records/posts/2113279842636419392_BTC.json",
-     "record_sha256": "c703999d1d839ec9efa7a85d0cb936d43423112e3f225afdac2dbed316fdd790"
+     "record_sha256": "0dbdaba16e33305a7a7f1da875304bb9acf0ea049d25ff2ddec70b69a05d5e2e"
     },
     {
      "schema": "post_price.v1",
@@ -40126,10 +40190,10 @@
       "price": 80154.09
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.44797015348811275,
+     "change_since_post": -0.4463996784194044,
      "exits": {
       "1": {
        "at": "2026-10-27T00:00:00Z",
@@ -40152,7 +40216,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -40185,7 +40249,7 @@
       "for_call": 0.020259976752277975
      },
      "record_file": "records/posts/2114492799794254164_BTC.json",
-     "record_sha256": "97087b3b01917e333d3e5e7d79107fb3cb2c9f927398776bb1b82056805bc080"
+     "record_sha256": "04243686373d6383bfa3e89ebc1b0eacd00ef77d90ad7212b54f4d71cc9c9fb8"
     },
     {
      "schema": "post_price.v1",
@@ -40210,10 +40274,10 @@
       "price": 81778.01
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 44247.45
+      "at": "2026-12-17T01:00:00Z",
+      "price": 44373.33
      },
-     "change_since_post": -0.4589321750431442,
+     "change_since_post": -0.4573928859359624,
      "exits": {
       "1": {
        "at": "2026-10-30T16:00:00Z",
@@ -40236,7 +40300,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -40247,7 +40311,7 @@
       "basis": "highest price"
      },
      "record_file": "records/posts/2115823513915290059_BTC.json",
-     "record_sha256": "ea0417211aeac15ede07af50b22b94d4210f87693427c7b51c25d1026c33808b"
+     "record_sha256": "956925dd499dfd262d10337309d59a9eb16b654ad7197d6a616998c02ff495b2"
     }
    ]
   },
@@ -62573,8 +62637,68 @@
      5.306
     ],
     [
-     "2026-12-16T09:21:39Z",
+     "2026-12-16T10:00:00Z",
+     5.307
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     5.305
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     5.3285
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     5.339
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     5.3285
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     5.3225
+    ],
+    [
+     "2026-12-16T16:00:00Z",
      5.298
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     5.291
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     5.2925
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     5.321
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     5.3375
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     5.333
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     5.334
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     5.3485
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     5.3475
+    ],
+    [
+     "2026-12-17T01:35:45Z",
+     5.411
     ]
    ],
    "posts": [
@@ -62602,10 +62726,10 @@
       "price": 5.56
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 5.298
+      "at": "2026-12-17T01:35:45Z",
+      "price": 5.411
      },
-     "change_since_post": -0.04712230215827329,
+     "change_since_post": -0.026798561151079148,
      "exits": {
       "1": {
        "at": "2025-12-24T16:30:00Z",
@@ -62628,7 +62752,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -62657,7 +62781,7 @@
       "for_call": 0.2424460431654678
      },
      "record_file": "records/posts/2003490330650575038_COPPER.json",
-     "record_sha256": "535f9361da5c61ff817ef9d51ece339e1cc2129c29db5a005f23ac6acdcb142e"
+     "record_sha256": "70901c3621056d47a53e922c4b7f17d82ee6b7dbe01b31b99550dd1ed5bb9fc3"
     },
     {
      "schema": "post_price.v1",
@@ -62683,10 +62807,10 @@
       "price": 6.0255
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 5.298
+      "at": "2026-12-17T01:35:45Z",
+      "price": 5.411
      },
-     "change_since_post": -0.12073686830968389,
+     "change_since_post": -0.10198323790556807,
      "exits": {
       "1": {
        "at": "2026-01-14T17:00:00Z",
@@ -62709,7 +62833,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -62740,7 +62864,7 @@
       "for_call": 0.14646087461621438
      },
      "record_file": "records/posts/2011110630338535867_COPPER.json",
-     "record_sha256": "fac556d2fdcd6d7a3b322c54750f484a6f6fc254d749f08f430a3af1761266df"
+     "record_sha256": "97d2be1a0d6a49285cd5223b58ff8be7e0d7b84959696a8dca1ce9b7854d1839"
     }
    ]
   },
@@ -64694,8 +64818,36 @@
      58.715
     ],
     [
-     "2026-12-15T21:00:00Z",
-     58.48
+     "2026-12-16T14:30:00Z",
+     58.52
+    ],
+    [
+     "2026-12-16T15:30:00Z",
+     58.25
+    ],
+    [
+     "2026-12-16T16:30:00Z",
+     57.83
+    ],
+    [
+     "2026-12-16T17:30:00Z",
+     58.02
+    ],
+    [
+     "2026-12-16T18:30:00Z",
+     58.0
+    ],
+    [
+     "2026-12-16T19:30:00Z",
+     58.76
+    ],
+    [
+     "2026-12-16T20:30:00Z",
+     58.98
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     58.8
     ]
    ],
    "posts": [
@@ -64723,10 +64875,10 @@
       "price": 95.31
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 58.48
+      "at": "2026-12-16T21:00:00Z",
+      "price": 58.8
      },
-     "change_since_post": -0.3864232504459134,
+     "change_since_post": -0.38306578533207436,
      "exits": {
       "1": {
        "at": "2026-09-09T14:30:00Z",
@@ -64749,7 +64901,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -64766,7 +64918,7 @@
       "for_call": 0.003986989822683862
      },
      "record_file": "records/bobloukas/2097324043334451439_COPX.json",
-     "record_sha256": "8756e47d69a8ec3d02609d11a42edb8c1e33c897cc0c097c4f5ec4147a5a9fc7"
+     "record_sha256": "84e43823c6b21af833189b4d3168c68dae482a05d333411064fd30983a000feb"
     },
     {
      "schema": "post_price.v1",
@@ -64792,10 +64944,10 @@
       "price": 86.0
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 58.48
+      "at": "2026-12-16T21:00:00Z",
+      "price": 58.8
      },
-     "change_since_post": -0.32000000000000006,
+     "change_since_post": -0.3162790697674419,
      "exits": {
       "1": {
        "at": "2026-10-05T14:30:00Z",
@@ -64818,7 +64970,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -64835,7 +64987,7 @@
       "for_call": 0.010813953488372219
      },
      "record_file": "records/bobloukas/2106750657877434407_COPX.json",
-     "record_sha256": "71a5268519f38d85e41916f13ceacd11e8b616692fd799862af7e5ce6592a0fe"
+     "record_sha256": "4aef9e8f71f5dc346c0836839e388e1c69b207bff176cfad1397a8564a4c7c5b"
     }
    ]
   },
@@ -69267,6 +69419,70 @@
     [
      "2026-12-16T09:00:00Z",
      1379.05
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     1368.91
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     1367.77
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     1375.76
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     1376.62
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     1370.16
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     1338.49
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     1315.11
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     1312.8
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     1315.5
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     1342.23
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     1352.19
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     1354.24
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     1350.81
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     1355.4
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     1360.45
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     1370.29
     ]
    ],
    "posts": [
@@ -69294,10 +69510,10 @@
       "price": 2244.04
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 1379.05
+      "at": "2026-12-17T01:00:00Z",
+      "price": 1370.29
      },
-     "change_since_post": -0.38546104347516086,
+     "change_since_post": -0.3893647172064669,
      "exits": {
       "1": {
        "at": "2026-11-01T08:00:00Z",
@@ -69320,7 +69536,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -69359,7 +69575,7 @@
       "for_call": 0.0856624659096985
      },
      "record_file": "records/posts/2116433840499790164_ETH.json",
-     "record_sha256": "a25ad1b87fbb27bc733671564647c79c5fc4aa81aaa91df63daba5b8dc1706f3"
+     "record_sha256": "160eeb7c81a755ef3b8fe2949340c352224c7aea3f57de841365eaf178975eb5"
     }
    ]
   },
@@ -91801,8 +92017,68 @@
      3685.3
     ],
     [
-     "2026-12-16T09:21:39Z",
-     3680.5
+     "2026-12-16T10:00:00Z",
+     3682.7
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     3669.6001
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     3676.5
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     3678.7
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     3661.3
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     3665.2
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     3637.7
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     3644.0
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     3641.8999
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     3653.8
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     3665.8999
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     3677.6001
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     3675.8
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     3679.0
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     3675.6001
+    ],
+    [
+     "2026-12-17T01:35:45Z",
+     3691.6001
     ]
    ],
    "posts": [
@@ -91830,10 +92106,10 @@
       "price": 4454.7998
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 3680.5
+      "at": "2026-12-17T01:35:45Z",
+      "price": 3691.6001
      },
-     "change_since_post": -0.17381247974375857,
+     "change_since_post": -0.17132076283203557,
      "exits": {
       "1": {
        "at": "2025-12-23T15:00:00Z",
@@ -91856,7 +92132,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -91885,7 +92161,7 @@
       "for_call": 0.2550732582864892
      },
      "record_file": "records/posts/2003111794072801304_GOLD.json",
-     "record_sha256": "f4fd650c5a5a60cf1e14ce3b574d81d928eef1fcd2c5108eaa4bfc9d2ea6e858"
+     "record_sha256": "8be7b2e8d9c9f3b92013eddb9f324e1a741ef9ec71e4fe17878d7b0baa5c4fed"
     },
     {
      "schema": "post_price.v1",
@@ -91911,10 +92187,10 @@
       "price": 4627.7002
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 3680.5
+      "at": "2026-12-17T01:35:45Z",
+      "price": 3691.6001
      },
-     "change_since_post": -0.20468054520904366,
+     "change_since_post": -0.20228192396733047,
      "exits": {
       "1": {
        "at": "2026-01-14T16:00:00Z",
@@ -91937,7 +92213,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -91966,7 +92242,7 @@
       "for_call": 0.20818113930543714
      },
      "record_file": "records/posts/2011105173104705981_GOLD.json",
-     "record_sha256": "5a141cdbf2a5393090807d4671074daa5210a2a3732ddab709aacbe881612ccf"
+     "record_sha256": "46365f8dc96832e06281529e40f92342cb4d494885bc7da0e20b3927774ec4d4"
     },
     {
      "schema": "post_price.v1",
@@ -91992,10 +92268,10 @@
       "price": 4504.8999
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 3680.5
+      "at": "2026-12-17T01:35:45Z",
+      "price": 3691.6001
      },
-     "change_since_post": -0.18300071439989163,
+     "change_since_post": -0.18053670848491,
      "exits": {
       "1": {
        "at": "2026-06-05T16:00:00Z",
@@ -92018,7 +92294,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -92050,7 +92326,7 @@
       "for_call": 0.05236518129958889
      },
      "record_file": "records/posts/2062554209212358962_GOLD.json",
-     "record_sha256": "4a450a7c225916b1753e05e27909e9688833741fab925dec5bb9fb9806bc066c"
+     "record_sha256": "0b057446af1a89afcc4a6e6d4b8cdb5deb5ab6ce973804b3165ca099d0be5da9"
     },
     {
      "schema": "post_price.v1",
@@ -92076,10 +92352,10 @@
       "price": 4148.5
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 3680.5
+      "at": "2026-12-17T01:35:45Z",
+      "price": 3691.6001
      },
-     "change_since_post": -0.1128118597083283,
+     "change_since_post": -0.11013616969989148,
      "exits": {
       "1": {
        "at": "2026-10-22T15:00:00Z",
@@ -92102,7 +92378,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -92119,7 +92395,7 @@
       "for_call": 0.16297459322646746
      },
      "record_file": "records/bobloukas/2112919830357577753_GOLD.json",
-     "record_sha256": "4fdb0e153a0e4d6ab0f767497cdca8efceaec8e0c67960d58b0f0f30f03ee42e"
+     "record_sha256": "8bb85f0881cf17219ff004191eab5e3ca427ee9418b9477b540ecd9177bfb99d"
     },
     {
      "schema": "post_price.v1",
@@ -92145,10 +92421,10 @@
       "price": 4040.3999
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 3680.5
+      "at": "2026-12-17T01:35:45Z",
+      "price": 3691.6001
      },
-     "change_since_post": -0.08907531652993061,
+     "change_since_post": -0.0863280389646579,
      "exits": {
       "1": {
        "at": "2026-10-25T22:00:00Z",
@@ -92171,7 +92447,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -92195,7 +92471,7 @@
       "for_call": 0.1405801440595026
      },
      "record_file": "records/posts/2113602987008356795_GOLD.json",
-     "record_sha256": "220a5dc25cebf7b6b9eac4c8dbdacee9020fbdca43ee0e782592a6a310d79fc4"
+     "record_sha256": "5cf1ee4094f214310506544cf5a4333ba0ba5d30dfe44a0a88f6bfe4951fb0a4"
     },
     {
      "schema": "post_price.v1",
@@ -92220,10 +92496,10 @@
       "price": 3905.7
      },
      "latest": {
-      "at": "2026-12-16T09:21:39Z",
-      "price": 3680.5
+      "at": "2026-12-17T01:35:45Z",
+      "price": 3691.6001
      },
-     "change_since_post": -0.0576593184320352,
+     "change_since_post": -0.054817292674808504,
      "exits": {
       "1": {
        "at": "2026-11-01T23:00:00Z",
@@ -92246,7 +92522,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:39Z",
+      "last_bar_at": "2026-12-17T01:35:45Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -92257,7 +92533,7 @@
       "basis": "highest price"
      },
      "record_file": "records/posts/2116199680157647216_GOLD.json",
-     "record_sha256": "7c669d9100fc6a764739c07d338c2dd4e50fa9081341af2e6661bc8e33421fa0"
+     "record_sha256": "b3a05da1584bce1ceaf7ca8ca998cd6325d1f21295a9f4e9a455a4cf6f5af191"
     }
    ]
   },
@@ -96689,6 +96965,70 @@
     [
      "2026-12-16T09:00:00Z",
      63.94
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     63.39
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     64.13
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     63.92
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     63.43
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     62.19
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     61.65
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     61.54
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     61.93
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     62.42
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     63.28
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     63.28
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     63.08
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     62.15
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     63.18
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     63.63
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     65.0
     ]
    ],
    "posts": [
@@ -96716,10 +97056,10 @@
       "price": 88.27
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 63.94
+      "at": "2026-12-17T01:00:00Z",
+      "price": 65.0
      },
-     "change_since_post": -0.27563158490993545,
+     "change_since_post": -0.2636229749631811,
      "exits": {
       "1": {
        "at": "2026-11-01T08:00:00Z",
@@ -96742,7 +97082,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -96790,7 +97130,7 @@
       "for_call": 0.004078395830973136
      },
      "record_file": "records/posts/2116433840499790164_HYPE.json",
-     "record_sha256": "d4924aeea289fda7fccbe71ddc41a806287c893aa07f553b4e8465b083b145ef"
+     "record_sha256": "c170f8df04e5d0d6311741b23a46007281ee292102ab9d7b9823798a2ed4c6c4"
     },
     {
      "schema": "post_price.v1",
@@ -96815,10 +97155,10 @@
       "price": 88.08
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 63.94
+      "at": "2026-12-17T01:00:00Z",
+      "price": 65.0
      },
-     "change_since_post": -0.2740690281562216,
+     "change_since_post": -0.26203451407811085,
      "exits": {
       "1": {
        "at": "2026-11-02T15:00:00Z",
@@ -96841,7 +97181,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -96882,7 +97222,7 @@
       "basis": "highest price"
      },
      "record_file": "records/posts/2116898993435463783_HYPE.json",
-     "record_sha256": "84e9486627c4057890460d4a86c61076b9a5b45a67724e65dffec6eddcb451d3"
+     "record_sha256": "fe7fccc810c4e5e96fc8ee3ec1d3c163930f8efcfaed7e6c39ccc850ede0979d"
     }
    ]
   },
@@ -101406,6 +101746,70 @@
     [
      "2026-12-16T09:00:00Z",
      4.748
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     4.731
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     4.767
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     4.77
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     4.74
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     4.776
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     4.727
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     4.713
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     4.726
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     4.686
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     4.743
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     4.733
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     4.729
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     4.686
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     4.722
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     4.737
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     4.745
     ]
    ],
    "posts": [
@@ -101433,10 +101837,10 @@
       "price": 7.234
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 4.748
+      "at": "2026-12-17T01:00:00Z",
+      "price": 4.745
      },
-     "change_since_post": -0.34365496267625095,
+     "change_since_post": -0.3440696709980646,
      "exits": {
       "1": {
        "at": "2026-10-31T09:00:00Z",
@@ -101459,7 +101863,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -101508,7 +101912,7 @@
       "for_call": 0.16643627315454812
      },
      "record_file": "records/posts/2116091851086393720_INJ.json",
-     "record_sha256": "a99e6478136a96518ba670f17607431b38be86ec61e81bee61933efc6dc4134b"
+     "record_sha256": "5b0a38d1757bb2ce66107ec943413361a5757b70f3892265756b674fb6b999ac"
     }
    ]
   },
@@ -105476,6 +105880,70 @@
     [
      "2026-12-16T09:00:00Z",
      0.1699
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     0.16966
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     0.17023
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     0.17038
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     0.17064
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     0.16717
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     0.16582
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     0.16565
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     0.16666
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     0.16795
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     0.16595
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     0.16587
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     0.16777
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     0.16782
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     0.16854
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     0.16989
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     0.1712
     ]
    ],
    "posts": [
@@ -105503,10 +105971,10 @@
       "price": 0.45938
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 0.1699
+      "at": "2026-12-17T01:00:00Z",
+      "price": 0.1712
      },
-     "change_since_post": -0.6301536854020637,
+     "change_since_post": -0.62732378423092,
      "exits": {
       "1": {
        "at": "2026-11-06T04:00:00Z",
@@ -105529,7 +105997,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -105574,7 +106042,7 @@
       "for_call": 0.11559057860594724
      },
      "record_file": "records/posts/2118181656398090718_KNTQ.json",
-     "record_sha256": "60e3a19753cf9927c559bf436ada4aebc74ce8b0c458cd7569c393d86c71c427"
+     "record_sha256": "0cbb1f8898be8fabdef65fe25990f18b036f3e28bf949e0db971b45db794069e"
     }
    ]
   },
@@ -109882,6 +110350,70 @@
     [
      "2026-12-16T09:00:00Z",
      2.1437
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     2.1551
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     2.2084
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     2.1747
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     2.1585
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     2.1277
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     2.1093
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     2.0925
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     2.1295
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     2.134
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     2.236
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     2.2843
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     2.2602
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     2.2482
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     2.293
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     2.3154
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     2.3406
     ]
    ],
    "posts": [
@@ -109909,10 +110441,10 @@
       "price": 3.2523
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 2.1437
+      "at": "2026-12-17T01:00:00Z",
+      "price": 2.3406
      },
-     "change_since_post": -0.34086646373335794,
+     "change_since_post": -0.2803246932939766,
      "exits": {
       "1": {
        "at": "2026-11-02T15:00:00Z",
@@ -109935,7 +110467,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -109982,7 +110514,7 @@
       "for_call": 0.09457922085908432
      },
      "record_file": "records/posts/2116898993435463783_LIT.json",
-     "record_sha256": "fc12eea72f2c9b4e8f069c783c017a80be0d56d0f64a7e82b08d5db016e0529e"
+     "record_sha256": "2e3408ad8eafa5d85efa73ab053d4d5bbdc4fafcd881dea6b344a8ba290db658"
     }
    ]
   },
@@ -113850,6 +114382,70 @@
     [
      "2026-12-16T09:00:00Z",
      0.00860768924867225
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     0.008528104708936139
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     0.008635529727177769
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     0.00865813245046017
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     0.008524284442860089
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     0.00832658675091297
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     0.008280310598575098
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     0.0082711540286098
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     0.00815757357341501
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     0.00834173591649377
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     0.00836794878129414
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     0.008458285236222319
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     0.00846303617259104
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     0.0086645617638832
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     0.008429574791258049
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     0.008413447685168898
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     0.00859852137120672
     ]
    ],
    "posts": [
@@ -113877,10 +114473,10 @@
       "price": 0.026565305221382396
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 0.00860768924867225
+      "at": "2026-12-17T01:00:00Z",
+      "price": 0.00859852137120672
      },
-     "change_since_post": -0.6759800357293119,
+     "change_since_post": -0.6763251429053495,
      "exits": {
       "1": {
        "at": "2026-11-06T04:00:00Z",
@@ -113903,7 +114499,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -113948,7 +114544,7 @@
       "for_call": 0.014748238601454133
      },
      "record_file": "records/posts/2118181656398090718_NEST.json",
-     "record_sha256": "832a89ba59b5fbb9bb41b308fd7950916e28b37912aff2e26af246ddae9717a8"
+     "record_sha256": "ca9acf506c2a78e27b006a5c8f25e5cd865f9e694a7088edecf1b9b3b3ee45e4"
     }
    ]
   },
@@ -114676,58 +115272,6 @@
     [
      "2024-12-20T05:00:00Z",
      29.165
-    ],
-    [
-     "2024-12-20T09:00:00Z",
-     29.37
-    ],
-    [
-     "2024-12-20T10:00:00Z",
-     29.305
-    ],
-    [
-     "2024-12-20T11:00:00Z",
-     29.235
-    ],
-    [
-     "2024-12-20T12:00:00Z",
-     29.25
-    ],
-    [
-     "2024-12-20T13:00:00Z",
-     29.285
-    ],
-    [
-     "2024-12-20T14:00:00Z",
-     29.405
-    ],
-    [
-     "2024-12-20T15:00:00Z",
-     29.635
-    ],
-    [
-     "2024-12-20T16:00:00Z",
-     30.0
-    ],
-    [
-     "2024-12-20T17:00:00Z",
-     29.945
-    ],
-    [
-     "2024-12-20T18:00:00Z",
-     29.96
-    ],
-    [
-     "2024-12-20T19:00:00Z",
-     30.15
-    ],
-    [
-     "2024-12-20T20:00:00Z",
-     30.16
-    ],
-    [
-     "2024-12-20T21:00:00Z",
-     30.125
     ],
     [
      "2024-12-22T23:00:00Z",
@@ -160146,8 +160690,68 @@
      42.22
     ],
     [
-     "2026-12-16T09:21:48Z",
-     42.075
+     "2026-12-16T10:00:00Z",
+     42.13
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     42.01
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     42.18
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     42.445
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     42.345
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     42.13
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     41.7
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     41.86
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     41.86
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     42.245
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     42.42
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     42.55
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     42.55
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     42.7
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     42.625
+    ],
+    [
+     "2026-12-17T01:35:30Z",
+     42.84
     ]
    ],
    "posts": [
@@ -160176,10 +160780,10 @@
       "interval": "1d"
      },
      "latest": {
-      "at": "2026-12-16T09:21:48Z",
-      "price": 42.075
+      "at": "2026-12-17T01:35:30Z",
+      "price": 42.84
      },
-     "change_since_post": 0.5132170472936524,
+     "change_since_post": 0.5407300845171734,
      "exits": {
       "1": {
        "at": "2024-04-08T04:00:00Z",
@@ -160205,10 +160809,10 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:48Z",
+      "last_bar_at": "2026-12-17T01:35:30Z",
       "max_lag_days": 2,
       "session_lag_days": 4,
-      "daily_until": "2024-12-21T09:00:00Z"
+      "daily_until": "2024-12-22T01:00:00Z"
      },
      "signed_returns": {
       "1": 0.0,
@@ -160325,7 +160929,7 @@
       "for_call": 1.9597194749145839
      },
      "record_file": "records/posts/1776235528741937435_SILVER.json",
-     "record_sha256": "7c5d9930352f81a522267b5981b89a9384f476db1eb4d87d893e10e98226d65d"
+     "record_sha256": "f835025683bbbed3283ff3b504b471a3220d7f914ae70f993b23b77717778068"
     },
     {
      "schema": "post_price.v1",
@@ -160351,10 +160955,10 @@
       "price": 52.48
      },
      "latest": {
-      "at": "2026-12-16T09:21:48Z",
-      "price": 42.075
+      "at": "2026-12-17T01:35:30Z",
+      "price": 42.84
      },
-     "change_since_post": -0.19826600609756084,
+     "change_since_post": -0.18368902439024382,
      "exits": {
       "1": {
        "at": "2025-11-28T14:30:00Z",
@@ -160377,10 +160981,10 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:48Z",
+      "last_bar_at": "2026-12-17T01:35:30Z",
       "max_lag_days": 2,
       "session_lag_days": 4,
-      "daily_until": "2024-12-21T09:00:00Z"
+      "daily_until": "2024-12-22T01:00:00Z"
      },
      "signed_returns": {
       "1": 0.04573170731707332,
@@ -160407,7 +161011,7 @@
       "for_call": 1.2751524390243905
      },
      "record_file": "records/posts/1993658195982876720_SILVER.json",
-     "record_sha256": "bdb258667e3dab1544ed52bb9d31848ca2a5c19c9672978e9790e958aef074d6"
+     "record_sha256": "73ceef5230efe973f62a48d8385b948ac29337d75cb3cc01c9fbe076b8167359"
     },
     {
      "schema": "post_price.v1",
@@ -160433,10 +161037,10 @@
       "price": 61.105
      },
      "latest": {
-      "at": "2026-12-16T09:21:48Z",
-      "price": 42.075
+      "at": "2026-12-17T01:35:30Z",
+      "price": 42.84
      },
-     "change_since_post": -0.3114311431143113,
+     "change_since_post": -0.29891170935275335,
      "exits": {
       "1": {
        "at": "2026-09-30T17:00:00Z",
@@ -160459,10 +161063,10 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:48Z",
+      "last_bar_at": "2026-12-17T01:35:30Z",
       "max_lag_days": 2,
       "session_lag_days": 4,
-      "daily_until": "2024-12-21T09:00:00Z"
+      "daily_until": "2024-12-22T01:00:00Z"
      },
      "signed_returns": {
       "1": 0.008346289174371968,
@@ -160477,7 +161081,7 @@
       "for_call": 0.36388184272972757
      },
      "record_file": "records/bobloukas/2104977267109896477_SILVER.json",
-     "record_sha256": "9760040572bed2e073f775f910c2f8be960c90a4c932f8ff91bd977042b45e90"
+     "record_sha256": "dd996ab577c9fbf49a2142472a455d12c2296dd859134caf263e6a44817921d0"
     },
     {
      "schema": "post_price.v1",
@@ -160503,10 +161107,10 @@
       "price": 61.06
      },
      "latest": {
-      "at": "2026-12-16T09:21:48Z",
-      "price": 42.075
+      "at": "2026-12-17T01:35:30Z",
+      "price": 42.84
      },
-     "change_since_post": -0.31092368162463146,
+     "change_since_post": -0.29839502129053386,
      "exits": {
       "1": {
        "at": "2026-10-05T14:00:00Z",
@@ -160529,10 +161133,10 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:48Z",
+      "last_bar_at": "2026-12-17T01:35:30Z",
       "max_lag_days": 2,
       "session_lag_days": 4,
-      "daily_until": "2024-12-21T09:00:00Z"
+      "daily_until": "2024-12-22T01:00:00Z"
      },
      "signed_returns": {
       "1": -0.005650180150671424,
@@ -160547,7 +161151,7 @@
       "for_call": 0.3634130363576811
      },
      "record_file": "records/bobloukas/2106744910896312646_SILVER.json",
-     "record_sha256": "829e1478cfe062d2e25b209812fd52586e3502fa6bb2f4e24d729afcb73f963e"
+     "record_sha256": "44dd5cbee3af7ed6771879683190c10792a996352048957e15912448d95e9ab4"
     },
     {
      "schema": "post_price.v1",
@@ -160573,10 +161177,10 @@
       "price": 53.84
      },
      "latest": {
-      "at": "2026-12-16T09:21:48Z",
-      "price": 42.075
+      "at": "2026-12-17T01:35:30Z",
+      "price": 42.84
      },
-     "change_since_post": -0.21851783060921248,
+     "change_since_post": -0.20430906389301629,
      "exits": {
       "1": {
        "at": "2026-10-25T22:00:00Z",
@@ -160599,10 +161203,10 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:21:48Z",
+      "last_bar_at": "2026-12-17T01:35:30Z",
       "max_lag_days": 2,
       "session_lag_days": 4,
-      "daily_until": "2024-12-21T09:00:00Z"
+      "daily_until": "2024-12-22T01:00:00Z"
      },
      "signed_returns": {
       "1": -0.007336552748885561,
@@ -160617,7 +161221,7 @@
       "for_call": 0.27804606240713237
      },
      "record_file": "records/bobloukas/2113613893662588966_SILVER.json",
-     "record_sha256": "ea4855111ec85a5bad9cd867595557a8cc59dac166fbc0420a20f02ed4d9d78c"
+     "record_sha256": "98a068002917e357409ad8e11ff21e7abd030600af57a26615bd5dd1b0ff215b"
     }
    ]
   },
@@ -161483,8 +162087,36 @@
      31.27
     ],
     [
-     "2026-12-15T21:00:00Z",
-     30.14
+     "2026-12-16T14:30:00Z",
+     34.69
+    ],
+    [
+     "2026-12-16T15:30:00Z",
+     34.47
+    ],
+    [
+     "2026-12-16T16:30:00Z",
+     32.9
+    ],
+    [
+     "2026-12-16T17:30:00Z",
+     33.665
+    ],
+    [
+     "2026-12-16T18:30:00Z",
+     34.2
+    ],
+    [
+     "2026-12-16T19:30:00Z",
+     35.84
+    ],
+    [
+     "2026-12-16T20:30:00Z",
+     36.655
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     35.96
     ]
    ],
    "posts": [
@@ -161512,10 +162144,10 @@
       "price": 79.445
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 30.14
+      "at": "2026-12-16T21:00:00Z",
+      "price": 35.96
      },
-     "change_since_post": -0.6206180376361004,
+     "change_since_post": -0.5473598086726665,
      "exits": {
       "1": {
        "at": "2026-11-02T14:30:00Z",
@@ -161538,7 +162170,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -161571,7 +162203,7 @@
       "for_call": 0.6807665680659576
      },
      "record_file": "records/posts/2116304617047007308_SOXL.json",
-     "record_sha256": "a4a6aa9cb46bbb1e818e0d17c6d1008c0ce8a055510dd5c1e38262d7adb79fde"
+     "record_sha256": "ba2caf2070213b66b14ad7aa933fdc5ecaa0a129f66159c3366b31455c6680cd"
     }
    ]
   },
@@ -168621,8 +169253,36 @@
      692.26
     ],
     [
-     "2026-12-15T21:00:00Z",
-     688.57
+     "2026-12-16T14:30:00Z",
+     691.9
+    ],
+    [
+     "2026-12-16T15:30:00Z",
+     691.0
+    ],
+    [
+     "2026-12-16T16:30:00Z",
+     688.72
+    ],
+    [
+     "2026-12-16T17:30:00Z",
+     691.99
+    ],
+    [
+     "2026-12-16T18:30:00Z",
+     692.79
+    ],
+    [
+     "2026-12-16T19:30:00Z",
+     697.4175
+    ],
+    [
+     "2026-12-16T20:30:00Z",
+     698.11
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     696.15
     ]
    ],
    "posts": [
@@ -168650,10 +169310,10 @@
       "price": 684.61
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": 0.005784315157534969,
+     "change_since_post": 0.016856312353018543,
      "exits": {
       "1": {
        "at": "2025-12-12T16:30:00Z",
@@ -168676,7 +169336,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -168705,7 +169365,7 @@
       "for_call": 0.14129212252231205
      },
      "record_file": "records/posts/1999149068459618541_STOCKS.json",
-     "record_sha256": "40976c8c30f7f839ff131fbd43794a61f23facd137fad7e6a2f888550a3f5485"
+     "record_sha256": "35136e30afc91b06f1f41db106e227053a53a3c283e596e34dc2195b74070057"
     },
     {
      "schema": "post_price.v1",
@@ -168731,10 +169391,10 @@
       "price": 696.52
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": -0.011413886176994126,
+     "change_since_post": -0.0005312123126399726,
      "exits": {
       "1": {
        "at": "2026-01-29T15:30:00Z",
@@ -168757,7 +169417,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -168786,7 +169446,7 @@
       "for_call": 0.12177683340033307
      },
      "record_file": "records/posts/2016523209500131511_STOCKS.json",
-     "record_sha256": "48c7153385611c702d4b751351d6aa58a0f06c5ffa1139ea5e6dde93eae2c921"
+     "record_sha256": "3ffe3b016aeb7b6c118645b6d72282376b48d479b1e2990c17aab930d31ee02b"
     },
     {
      "schema": "post_price.v1",
@@ -168812,10 +169472,10 @@
       "price": 683.165
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": 0.007911705078568199,
+     "change_since_post": 0.019007121266458427,
      "exits": {
       "1": {
        "at": "2026-02-13T18:30:00Z",
@@ -168838,7 +169498,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -168867,7 +169527,7 @@
       "for_call": 0.1437061324862956
      },
      "record_file": "records/posts/2022006665764082140_STOCKS.json",
-     "record_sha256": "e445aefafe63af0df6bd465afeae575fa8a91c53242f6d644ef49a9b57a9099a"
+     "record_sha256": "13a650034d1afbca3d72504b58ab0113c91cf78d2effecb84d3e791e96402877"
     },
     {
      "schema": "post_price.v1",
@@ -168893,10 +169553,10 @@
       "price": 678.7
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": 0.014542507735376464,
+     "change_since_post": 0.025710917931339283,
      "exits": {
       "1": {
        "at": "2026-03-03T14:30:00Z",
@@ -168919,7 +169579,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -168951,7 +169611,7 @@
       "for_call": 0.15123029320760284
      },
      "record_file": "records/posts/2028472872604209602_STOCKS.json",
-     "record_sha256": "fc265d8ddc1e805efbf0cfedc0df32debbce5776ed3522d2a24c2e301c637a2a"
+     "record_sha256": "96f18a88f0c0501c404bea1094abf2e53b09cc8d273da970245ad4c03c7e9650"
     },
     {
      "schema": "post_price.v1",
@@ -168977,10 +169637,10 @@
       "price": 676.14
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": 0.018383766675540647,
+     "change_since_post": 0.029594462685242684,
      "exits": {
       "1": {
        "at": "2026-03-12T14:30:00Z",
@@ -169003,7 +169663,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -169032,7 +169692,7 @@
       "for_call": 0.0688540834738367
      },
      "record_file": "records/posts/2031739333057659161_STOCKS.json",
-     "record_sha256": "a477275ef243ccbc2732c3a963d5f942af4eee99693393fe7540028e58d6a835"
+     "record_sha256": "07fecfd8b87f92ce5c0de087fad6315a7f1fd9a112552a3f10ff005a24ab3cbf"
     },
     {
      "schema": "post_price.v1",
@@ -169058,10 +169718,10 @@
       "price": 769.69
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": -0.10539308033104233,
+     "change_since_post": -0.0955449596590836,
      "exits": {
       "1": {
        "at": "2026-10-06T13:30:00Z",
@@ -169084,7 +169744,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -169101,7 +169761,7 @@
       "for_call": 0.015135963829593813
      },
      "record_file": "records/bobloukas/2107063137958564197_STOCKS.json",
-     "record_sha256": "f1a536f1cdfeb9b02687030bfcc7fdc1ace818415733795117d8ad5faff74780"
+     "record_sha256": "a4dcf1b7d06f3783873e42b799381105f9e11b7b31d84725f5bf8679a8b22d4e"
     },
     {
      "schema": "post_price.v1",
@@ -169127,10 +169787,10 @@
       "price": 778.85
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": -0.11591448931116388,
+     "change_since_post": -0.10618219169288057,
      "exits": {
       "1": {
        "at": "2026-10-07T14:30:00Z",
@@ -169153,7 +169813,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -169170,7 +169830,7 @@
       "for_call": 0.003197021249277787
      },
      "record_file": "records/bobloukas/2107475725573906895_STOCKS.json",
-     "record_sha256": "1369290d6dd43a11ac7571e9243a13ba76aa8665f0db436b386feaae060c3a30"
+     "record_sha256": "8515e1892b11c4a4ead2171fafce769f25949c4050fa60505cda077c5236228c"
     },
     {
      "schema": "post_price.v1",
@@ -169196,10 +169856,10 @@
       "price": 757.56
      },
      "latest": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57
+      "at": "2026-12-16T21:00:00Z",
+      "price": 696.15
      },
-     "change_since_post": -0.09106869422883979,
+     "change_since_post": -0.08106288610803103,
      "exits": {
       "1": {
        "at": "2026-11-02T14:30:00Z",
@@ -169222,7 +169882,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-15T21:00:00Z",
+      "last_bar_at": "2026-12-16T21:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 4
      },
@@ -169240,14 +169900,14 @@
       "reason": "the post opens with 'Short S&P 500 futures'; oil is mentioned only as macro context ('Oil up and EURCHF down say Iran and Ukraine are heating up'), not as a position"
      },
      "best": {
-      "at": "2026-12-15T21:00:00Z",
-      "price": 688.57,
-      "move": -0.09106869422883979,
+      "at": "2026-12-16T16:30:00Z",
+      "price": 688.72,
+      "move": -0.0908706901103542,
       "basis": "call side",
-      "for_call": 0.09106869422883979
+      "for_call": 0.0908706901103542
      },
      "record_file": "records/posts/2116203980111933911_STOCKS.json",
-     "record_sha256": "4cdbf83f93ac5ef41a4c26e298547e6d39b2e191fd4952c4419425be6356851e"
+     "record_sha256": "3017042c88a6fd332a4745d64fb904f72127f3e24d4ca1854a8022d4c697ae40"
     }
    ]
   },
@@ -173803,6 +174463,70 @@
     [
      "2026-12-16T09:00:00Z",
      356.02
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     354.31
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     353.18
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     353.51
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     355.16
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     349.63
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     353.43
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     348.17
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     350.98
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     344.1
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     348.34
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     351.49
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     350.08
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     342.68
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     343.71
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     343.74
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     344.79
     ]
    ],
    "posts": [
@@ -173830,10 +174554,10 @@
       "price": 623.54
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 356.02
+      "at": "2026-12-17T01:00:00Z",
+      "price": 344.79
      },
-     "change_since_post": -0.4290342239471405,
+     "change_since_post": -0.44704429547422775,
      "exits": {
       "1": {
        "at": "2026-10-31T01:00:00Z",
@@ -173856,7 +174580,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -173905,7 +174629,7 @@
       "for_call": 0.03486544568111105
      },
      "record_file": "records/posts/2115966476817739790_XMR.json",
-     "record_sha256": "6c14dd9c9a5d28a01f6d08df37cd188396b2aca80b3540e5d48a09aa219d6aa0"
+     "record_sha256": "cf6edeb8559f4a76806a17b7f71d8c339187699ea3dccd78db91f02873ba037c"
     }
    ]
   },
@@ -178461,6 +179185,70 @@
     [
      "2026-12-16T09:00:00Z",
      0.7402
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     0.7365
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     0.7368
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     0.7367
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     0.7341
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     0.7331
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     0.7279
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     0.7209
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     0.723
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     0.717
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     0.7286
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     0.7318
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     0.7301
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     0.7286
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     0.734
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     0.7336
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     0.7345
     ]
    ],
    "posts": [
@@ -178488,10 +179276,10 @@
       "price": 1.2247
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 0.7402
+      "at": "2026-12-17T01:00:00Z",
+      "price": 0.7345
      },
-     "change_since_post": -0.39560708744998774,
+     "change_since_post": -0.40026128847881104,
      "exits": {
       "1": {
        "at": "2026-10-31T01:00:00Z",
@@ -178514,7 +179302,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -178563,7 +179351,7 @@
       "for_call": 0.08140769167959516
      },
      "record_file": "records/posts/2115966476817739790_XRP.json",
-     "record_sha256": "9502e787c7bff4c969c7a98424dc8641cbf85daf0d4be02ad1b4f60448e55d80"
+     "record_sha256": "60dcc3d383ba9a94bfd22e7d8e83e4f5c6fadb8bc15dd0371afa2a1c805d9049"
     }
    ]
   },
@@ -186203,6 +186991,70 @@
     [
      "2026-12-16T09:00:00Z",
      328.75
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     328.97
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     328.75
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     328.36
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     328.8
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     327.42
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     323.98
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     323.99
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     324.9
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     326.93
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     327.32
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     327.43
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     326.43
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     326.92
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     327.15
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     327.19
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     326.98
     ]
    ],
    "posts": [
@@ -186231,10 +187083,10 @@
       "price": 340.31
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 328.75
+      "at": "2026-12-17T01:00:00Z",
+      "price": 326.98
      },
-     "change_since_post": -0.03396902823895864,
+     "change_since_post": -0.03917016837589249,
      "exits": {
       "1": {
        "at": "2026-09-28T22:00:00Z",
@@ -186257,7 +187109,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -186293,7 +187145,7 @@
       "for_call": 0.048837824336634306
      },
      "record_file": "records/corbanu/aapl-entry_XYZ-AAPL.json",
-     "record_sha256": "aa125248c96dd0c5e1b1ffd5f795c4d8ef7793531ca5a63fb526e9ba53a2b8db"
+     "record_sha256": "39e02cdfa012076c8ebc1911c0b66f97ebeec72068a0151d5d753c92055170c4"
     },
     {
      "schema": "post_price.v1",
@@ -186319,10 +187171,10 @@
       "price": 344.54
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 328.75
+      "at": "2026-12-17T01:00:00Z",
+      "price": 326.98
      },
-     "change_since_post": -0.04582922157079006,
+     "change_since_post": -0.050966506066059125,
      "exits": {
       "1": {
        "at": "2026-10-29T22:00:00Z",
@@ -186345,7 +187197,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -186367,7 +187219,7 @@
       "for_call": 0.06051546990189827
      },
      "record_file": "records/posts/2115550350832996432_XYZ-AAPL.json",
-     "record_sha256": "ccd916aec984ae32faaf48d6ef739e4caea44ef1fa4af226a76ab705143a5900"
+     "record_sha256": "037c023fd1f67af26780d112e0388117be16c9a6ab93d1b08f33531b6c7b3224"
     }
    ]
   },
@@ -196219,6 +197071,70 @@
     [
      "2026-12-16T09:00:00Z",
      112.67
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     112.48
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     111.94
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     114.08
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     115.14
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     119.25
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     122.0
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     121.72
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     121.22
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     121.05
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     124.41
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     125.68
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     127.47
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     127.37
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     127.59
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     127.39
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     127.62
     ]
    ],
    "posts": [
@@ -196247,10 +197163,10 @@
       "price": 209.19
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 112.67
+      "at": "2026-12-17T01:00:00Z",
+      "price": 127.62
      },
-     "change_since_post": -0.4613987284287012,
+     "change_since_post": -0.3899325971604761,
      "exits": {
       "1": {
        "at": "2026-09-05T21:00:00Z",
@@ -196273,7 +197189,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -196309,7 +197225,7 @@
       "for_call": 0.6213442325158947
      },
      "record_file": "records/corbanu/cbrs-entry_XYZ-CBRS.json",
-     "record_sha256": "a86fc61fae501484cd11580da0967ba104cecf177393e63722c7cfa50fd9f3de"
+     "record_sha256": "d2f2fb550501f00e83ba9fdeb71d2b09ec7542c14f18891b7c7fd943922f3284"
     },
     {
      "schema": "post_price.v1",
@@ -196336,10 +197252,10 @@
       "price": 192.69
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 112.67
+      "at": "2026-12-17T01:00:00Z",
+      "price": 127.62
      },
-     "change_since_post": -0.4152784264881415,
+     "change_since_post": -0.33769266697804756,
      "exits": {
       "1": {
        "at": "2026-10-01T04:00:00Z",
@@ -196362,7 +197278,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -196398,7 +197314,7 @@
       "for_call": 0.5889200269863512
      },
      "record_file": "records/corbanu/cbrs-add_XYZ-CBRS.json",
-     "record_sha256": "a47bfaa668b8d667d362b7fe22d75262f5be662eb8e34f6aad92b9e4f1dcf47b"
+     "record_sha256": "1c087fb459fac8d01e41e2dd8c4cdbe59289f918724b733c7ba6210338e19b40"
     }
    ]
   },
@@ -206250,6 +207166,70 @@
     [
      "2026-12-16T09:00:00Z",
      5.9481
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     5.9517
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     5.9273
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     5.9663
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     5.9976
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     6.0198
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     5.9625
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     5.9301
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     5.9558
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     5.9595
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     5.9992
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     6.0153
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     6.0942
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     6.0669
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     6.0887
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     6.0867
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     6.0923
     ]
    ],
    "posts": [
@@ -206278,10 +207258,10 @@
       "price": 8.3489
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 5.9481
+      "at": "2026-12-17T01:00:00Z",
+      "price": 6.0923
      },
-     "change_since_post": -0.28755884008671806,
+     "change_since_post": -0.2702871036903066,
      "exits": {
       "1": {
        "at": "2026-09-05T21:00:00Z",
@@ -206304,7 +207284,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -206340,7 +207320,7 @@
       "for_call": 0.059061672795218456
      },
      "record_file": "records/corbanu/cxmt-entry_XYZ-CXMT.json",
-     "record_sha256": "428994508ff60a35979228217277759f1082d63a96e4ccfec8295e91ca36de58"
+     "record_sha256": "c65a04ae5968a97067dfe74a2b8cd0de6eaf9859a76e4d2c21ab135124f3bf71"
     }
    ]
   },
@@ -215124,6 +216104,70 @@
     [
      "2026-12-16T09:00:00Z",
      58062.0
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     58133.0
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     58017.0
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     58022.0
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     58232.0
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     58372.0
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     58107.0
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     57823.0
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     58083.0
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     58164.0
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     58640.0
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     58714.0
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     58674.0
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     58826.0
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     58843.0
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     58657.0
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     58982.0
     ]
    ],
    "posts": [
@@ -215152,10 +216196,10 @@
       "price": 63624.0
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 58062.0
+      "at": "2026-12-17T01:00:00Z",
+      "price": 58982.0
      },
-     "change_since_post": -0.08741984156921911,
+     "change_since_post": -0.0729598893499308,
      "exits": {
       "1": {
        "at": "2026-09-17T00:00:00Z",
@@ -215178,7 +216222,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -215214,7 +216258,7 @@
       "for_call": 0.1426191374324154
      },
      "record_file": "records/corbanu/jp225-entry_XYZ-JP225.json",
-     "record_sha256": "ad4b0ad9c262eab65fa650523cd86d626c055e84355b2af16368d1d7e1ac8d71"
+     "record_sha256": "fd1c7dff40fa0e228f2b37229e2fd9f07dc9677951232726293e7c1979af67d4"
     }
    ]
   },
@@ -223998,6 +225042,70 @@
     [
      "2026-12-16T09:00:00Z",
      54.153
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     54.368
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     54.265
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     54.506
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     54.742
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     54.915
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     55.531
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     55.429
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     55.402
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     55.362
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     56.424
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     56.816
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     57.199
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     57.377
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     57.49
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     56.843
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     58.188
     ]
    ],
    "posts": [
@@ -224033,10 +225141,10 @@
       "price": 109.87666666666667
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 54.153
+      "at": "2026-12-17T01:00:00Z",
+      "price": 58.188
      },
-     "change_since_post": -0.5071474076995419,
+     "change_since_post": -0.470424415253466,
      "exits": {
       "1": {
        "at": "2026-09-17T00:00:00Z",
@@ -224059,7 +225167,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -224095,7 +225203,7 @@
       "for_call": 0.19922337165913317
      },
      "record_file": "records/corbanu/kioxia-entry_XYZ-KIOXIA.json",
-     "record_sha256": "a8f46b6875b1b36be9a19aee675c254cdf8b66f95b0b6a0a6af29209e847fb46"
+     "record_sha256": "62366cf29b073b91d1063f28f73ee5bd3504252df2ccf311704c8224bcd0aa4c"
     }
    ]
   },
@@ -231823,6 +232931,70 @@
     [
      "2026-12-16T09:00:00Z",
      110.04
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     109.27
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     108.93
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     109.38
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     109.87
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     112.0
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     112.11
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     109.3
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     108.99
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     107.95
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     109.9
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     110.9
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     112.41
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     112.18
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     112.41
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     112.32
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     112.21
     ]
    ],
    "posts": [
@@ -231855,10 +233027,10 @@
       "price": 137.94
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 110.04
+      "at": "2026-12-17T01:00:00Z",
+      "price": 112.21
      },
-     "change_since_post": -0.20226185297955623,
+     "change_since_post": -0.18653037552559082,
      "exits": {
       "1": {
        "at": "2026-09-28T00:00:00Z",
@@ -231881,7 +233053,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -231917,7 +233089,7 @@
       "for_call": 0.0712628679135856
      },
      "record_file": "records/corbanu/orcl-entry_XYZ-ORCL.json",
-     "record_sha256": "b65ad2b5c68f197709a2439effa4687af5223adbd75354a399141c35cb246260"
+     "record_sha256": "f98bd23200269f322ae9313e47278be192cbbcd4ee35d7f488e1b48b2bb92bea"
     }
    ]
   },
@@ -239557,6 +240729,70 @@
     [
      "2026-12-16T09:00:00Z",
      870.79
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     871.09
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     867.25
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     869.86
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     877.92
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     880.49
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     880.36
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     878.9
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     881.48
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     884.36
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     902.73
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     905.4
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     908.16
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     913.86
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     912.63
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     916.66
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     905.94
     ]
    ],
    "posts": [
@@ -239585,10 +240821,10 @@
       "price": 1364.9
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 870.79
+      "at": "2026-12-17T01:00:00Z",
+      "price": 905.94
      },
-     "change_since_post": -0.36201186900139215,
+     "change_since_post": -0.33625906659828564,
      "exits": {
       "1": {
        "at": "2026-09-28T22:00:00Z",
@@ -239611,7 +240847,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -239647,7 +240883,7 @@
       "for_call": 0.013700637409333805
      },
      "record_file": "records/corbanu/skhx-entry_XYZ-SKHX.json",
-     "record_sha256": "f54dcc52beb3e4ea4c8860a82cf3206a59a69ef34405aadac87c48af931c77ea"
+     "record_sha256": "c0e6d9534c82edf78ef7c9f0df5c3fa1febda3cc3b7c8fd7233d65d03116c42d"
     }
    ]
   },
@@ -282675,6 +283911,70 @@
     [
      "2026-12-16T09:00:00Z",
      612.7
+    ],
+    [
+     "2026-12-16T10:00:00Z",
+     608.99
+    ],
+    [
+     "2026-12-16T11:00:00Z",
+     614.85
+    ],
+    [
+     "2026-12-16T12:00:00Z",
+     616.25
+    ],
+    [
+     "2026-12-16T13:00:00Z",
+     618.97
+    ],
+    [
+     "2026-12-16T14:00:00Z",
+     614.38
+    ],
+    [
+     "2026-12-16T15:00:00Z",
+     605.25
+    ],
+    [
+     "2026-12-16T16:00:00Z",
+     602.76
+    ],
+    [
+     "2026-12-16T17:00:00Z",
+     605.08
+    ],
+    [
+     "2026-12-16T18:00:00Z",
+     604.78
+    ],
+    [
+     "2026-12-16T19:00:00Z",
+     625.53
+    ],
+    [
+     "2026-12-16T20:00:00Z",
+     632.39
+    ],
+    [
+     "2026-12-16T21:00:00Z",
+     632.7
+    ],
+    [
+     "2026-12-16T22:00:00Z",
+     628.75
+    ],
+    [
+     "2026-12-16T23:00:00Z",
+     641.88
+    ],
+    [
+     "2026-12-17T00:00:00Z",
+     652.16
+    ],
+    [
+     "2026-12-17T01:00:00Z",
+     650.95
     ]
    ],
    "posts": [
@@ -282703,10 +284003,10 @@
       "price": 54.49
      },
      "latest": {
-      "at": "2026-12-16T09:00:00Z",
-      "price": 612.7
+      "at": "2026-12-17T01:00:00Z",
+      "price": 650.95
      },
-     "change_since_post": 10.2442650027528,
+     "change_since_post": 10.94622866581024,
      "exits": {
       "1": {
        "at": "2025-09-25T07:00:00Z",
@@ -282729,7 +284029,7 @@
      "unresolved": {},
      "resolved_with": {
       "prices": "live:binance+yahoo",
-      "last_bar_at": "2026-12-16T09:00:00Z",
+      "last_bar_at": "2026-12-17T01:00:00Z",
       "max_lag_days": 2,
       "session_lag_days": 2
      },
@@ -282751,14 +284051,14 @@
       "for_call": 29.915764360433105
      },
      "record_file": "records/posts/1970742039722479782_ZEC.json",
-     "record_sha256": "e1aa71b2347338be8fbd20c1219a38197df24f131c8f8ef09e5d53607fc334af"
+     "record_sha256": "bf2b44b93f76a15dcfd5f58d9092960d8d87ea88294f02f360800dbf263783eb"
     }
    ]
   }
  ],
  "ratings": {
   "version": "quanty.rating.v1",
-  "as_of": "2026-12-16T09:32:13Z",
+  "as_of": "2026-12-17T01:49:43Z",
   "formula": {
    "k": 10,
    "weights": {
@@ -282805,10 +284105,10 @@
       "posted_at": "2025-11-04T15:38:57Z",
       "side": "long",
       "state": "open",
-      "result": -0.5712332584797507,
+      "result": -0.5700134558149063,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.0010922604680203563
+      "quality": 0.0011192347090513977
      },
      {
       "post_id": "1993658195982876720",
@@ -282816,10 +284116,10 @@
       "posted_at": "2025-11-26T12:28:48Z",
       "side": "long",
       "state": "open",
-      "result": -0.19826600609756084,
+      "result": -0.18368902439024382,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 1.8609100379960353
+      "quality": 2.475212108303822
      },
      {
       "post_id": "1999149068459618541",
@@ -282827,10 +284127,10 @@
       "posted_at": "2025-12-11T16:07:34Z",
       "side": "long",
       "state": "open",
-      "result": 0.005784315157534969,
+      "result": 0.016856312353018543,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 52.88893633375286
+      "quality": 58.3492285535263
      },
      {
       "post_id": "2003111794072801304",
@@ -282838,10 +284138,10 @@
       "posted_at": "2025-12-22T14:34:02Z",
       "side": "long",
       "state": "open",
-      "result": -0.17381247974375857,
+      "result": -0.17132076283203557,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 2.99956089747824
+      "quality": 3.1480044298560017
      },
      {
       "post_id": "2003490330650575038",
@@ -282849,10 +284149,10 @@
       "posted_at": "2025-12-23T15:38:12Z",
       "side": "long",
       "state": "open",
-      "result": -0.04712230215827329,
+      "result": -0.026798561151079148,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 28.04065181626263
+      "quality": 36.912527515540546
      },
      {
       "post_id": "2009356789356314714",
@@ -282860,10 +284160,10 @@
       "posted_at": "2026-01-08T20:09:25Z",
       "side": "short",
       "state": "open",
-      "result": 0.5133772869698683,
+      "result": 0.5119928892900871,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.99652586688829
+      "quality": 99.99642833468478
      },
      {
       "post_id": "2011105173104705981",
@@ -282871,10 +284171,10 @@
       "posted_at": "2026-01-13T15:56:52Z",
       "side": "long",
       "state": "open",
-      "result": -0.20468054520904366,
+      "result": -0.20228192396733047,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 1.640527683532234
+      "quality": 1.7197596012857232
      },
      {
       "post_id": "2011110630338535867",
@@ -282882,10 +284182,10 @@
       "posted_at": "2026-01-13T16:18:33Z",
       "side": "long",
       "state": "open",
-      "result": -0.12073686830968389,
+      "result": -0.10198323790556807,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 8.205578001113146
+      "quality": 11.510087291864842
      },
      {
       "post_id": "2016523209500131511",
@@ -282893,10 +284193,10 @@
       "posted_at": "2026-01-28T14:46:12Z",
       "side": "long",
       "state": "open",
-      "result": -0.011413886176994126,
+      "result": -0.0005312123126399726,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 44.31771118660165
+      "quality": 49.734396342001055
      },
      {
       "post_id": "2017256982743339269",
@@ -282904,10 +284204,10 @@
       "posted_at": "2026-01-30T15:21:58Z",
       "side": "short",
       "state": "open",
-      "result": 0.46614462052699934,
+      "result": 0.46462585017598335,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.99106528989381
+      "quality": 99.99078975589032
      },
      {
       "post_id": "2022006665764082140",
@@ -282915,10 +284215,10 @@
       "posted_at": "2026-02-12T17:55:30Z",
       "side": "long",
       "state": "open",
-      "result": 0.007911705078568199,
+      "result": 0.019007121266458427,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 53.94761925667867
+      "quality": 59.39074537323988
      },
      {
       "post_id": "2023793838322782454",
@@ -282926,10 +284226,10 @@
       "posted_at": "2026-02-17T16:17:05Z",
       "side": "short",
       "state": "open",
-      "result": 0.34465076833572883,
+      "result": 0.3427863589453142,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.89861797940122
+      "quality": 99.89477031522541
      },
      {
       "post_id": "2028472872604209602",
@@ -282937,10 +284237,10 @@
       "posted_at": "2026-03-02T14:09:54Z",
       "side": "long",
       "state": "open",
-      "result": 0.014542507735376464,
+      "result": 0.025710917931339283,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 57.22042521287358
+      "quality": 62.57948343877853
      },
      {
       "post_id": "2031739333057659161",
@@ -282948,10 +284248,10 @@
       "posted_at": "2026-03-11T14:29:39Z",
       "side": "short",
       "state": "open",
-      "result": -0.018383766675540647,
+      "result": -0.029594462685242684,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 40.91028621485569
+      "quality": 35.620148928538235
      },
      {
       "post_id": "2062277523288068152",
@@ -282959,10 +284259,10 @@
       "posted_at": "2026-06-03T20:57:31Z",
       "side": "long",
       "state": "open",
-      "result": -0.3193461285176258,
+      "result": -0.31740972971176906,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.16805997019016417
+      "quality": 0.17468467586937209
      },
      {
       "post_id": "2062554209212358962",
@@ -282970,10 +284270,10 @@
       "posted_at": "2026-06-04T15:16:58Z",
       "side": "long",
       "state": "open",
-      "result": -0.18300071439989163,
+      "result": -0.18053670848491,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 2.508661270562264
+      "quality": 2.6320497978358333
      },
      {
       "post_id": "2094827036812435935",
@@ -282981,10 +284281,10 @@
       "posted_at": "2026-09-01T16:37:40Z",
       "side": "long",
       "state": "open",
-      "result": -0.42977158232749335,
+      "result": -0.4281493339670428,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.018491457833924585
+      "quality": 0.019101134974476963
      },
      {
       "post_id": "2097324043334451439",
@@ -282992,10 +284292,10 @@
       "posted_at": "2026-09-08T13:59:52Z",
       "side": "long",
       "state": "open",
-      "result": -0.3864232504459134,
+      "result": -0.38306578533207436,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.04399255582011108
+      "quality": 0.04704662735668563
      },
      {
       "post_id": "2100953898630443447",
@@ -283003,10 +284303,10 @@
       "posted_at": "2026-09-18T14:23:37Z",
       "side": "long",
       "state": "open",
-      "result": -0.45331558802601957,
+      "result": -0.4517603202359144,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.011547837839529507
+      "quality": 0.011912638874193249
      },
      {
       "post_id": "2102014028855820403",
@@ -283014,10 +284314,10 @@
       "posted_at": "2026-09-21T12:36:12Z",
       "side": "long",
       "state": "open",
-      "result": -0.4814123975950213,
+      "result": -0.4799370626911852,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.00658379727882874
+      "quality": 0.00678094450249489
      },
      {
       "post_id": "2102024327075877097",
@@ -283025,10 +284325,10 @@
       "posted_at": "2026-09-21T13:17:07Z",
       "side": "long",
       "state": "open",
-      "result": -0.482282208143907,
+      "result": -0.48080934777254436,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.006470261968267721
+      "quality": 0.006663679906679931
      },
      {
       "post_id": "2104977267109896477",
@@ -283036,10 +284336,10 @@
       "posted_at": "2026-09-29T16:51:03Z",
       "side": "short",
       "state": "open",
-      "result": 0.3114311431143113,
+      "result": 0.29891170935275335,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.80317158115781
+      "quality": 99.74731056990805
      },
      {
       "post_id": "2105699317004583026",
@@ -283047,10 +284347,10 @@
       "posted_at": "2026-10-01T16:40:13Z",
       "side": "long",
       "state": "open",
-      "result": -0.4745083252179283,
+      "result": -0.4730133488515712,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.007558580227446043
+      "quality": 0.007787972879640392
      },
      {
       "post_id": "2106744910896312646",
@@ -283058,10 +284358,10 @@
       "posted_at": "2026-10-04T13:55:02Z",
       "side": "short",
       "state": "open",
-      "result": 0.31092368162463146,
+      "result": 0.29839502129053386,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.8011677447941
+      "quality": 99.74469250038541
      },
      {
       "post_id": "2106750657877434407",
@@ -283069,10 +284369,10 @@
       "posted_at": "2026-10-04T14:17:53Z",
       "side": "long",
       "state": "open",
-      "result": -0.32000000000000006,
+      "result": -0.3162790697674419,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.1658801080174399
+      "quality": 0.17867271855439526
      },
      {
       "post_id": "2107063137958564197",
@@ -283080,10 +284380,10 @@
       "posted_at": "2026-10-05T10:59:34Z",
       "side": "long",
       "state": "open",
-      "result": -0.10539308033104233,
+      "result": -0.0955449596590836,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 10.833505957443762
+      "quality": 12.887986617287105
      },
      {
       "post_id": "2107475725573906895",
@@ -283091,10 +284391,10 @@
       "posted_at": "2026-10-06T14:19:02Z",
       "side": "long",
       "state": "open",
-      "result": -0.11591448931116388,
+      "result": -0.10618219169288057,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 8.961949408752098
+      "quality": 10.6819915996209
      },
      {
       "post_id": "2110764348981612915",
@@ -283102,10 +284402,10 @@
       "posted_at": "2026-10-15T16:06:51Z",
       "side": "long",
       "state": "open",
-      "result": -0.46110677874180606,
+      "result": -0.4595736761857947,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.009881764289296768
+      "quality": 0.010189421169584989
      },
      {
       "post_id": "2112915214479798344",
@@ -283113,10 +284413,10 @@
       "posted_at": "2026-10-21T14:33:37Z",
       "side": "long",
       "state": "open",
-      "result": -0.47683028614243983,
+      "result": -0.4753419155452553,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.007215616123311008
+      "quality": 0.007433618966992128
      },
      {
       "post_id": "2112919830357577753",
@@ -283124,10 +284424,10 @@
       "posted_at": "2026-10-21T14:51:58Z",
       "side": "long",
       "state": "open",
-      "result": -0.47683028614243983,
+      "result": -0.4753419155452553,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.007215616123311008
+      "quality": 0.007433618966992128
      },
      {
       "post_id": "2112919830357577753",
@@ -283135,10 +284435,10 @@
       "posted_at": "2026-10-21T14:51:58Z",
       "side": "short",
       "state": "open",
-      "result": 0.1128118597083283,
+      "result": 0.11013616969989148,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 90.51871864632639
+      "quality": 90.04938061155599
      },
      {
       "post_id": "2113613893662588966",
@@ -283146,10 +284446,10 @@
       "posted_at": "2026-10-23T12:49:55Z",
       "side": "short",
       "state": "open",
-      "result": 0.21851783060921248,
+      "result": 0.20430906389301629,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 98.75112125346067
+      "quality": 98.34744059087339
      },
      {
       "post_id": "2115823513915290059",
@@ -283157,7 +284457,7 @@
       "posted_at": "2026-10-29T15:10:10Z",
       "side": "none",
       "state": "open",
-      "result": -0.4589321750431442,
+      "result": -0.4573928859359624,
       "counted": false,
       "why": "no side stated: counts against clarity only"
      },
@@ -283167,7 +284467,7 @@
       "posted_at": "2026-10-30T16:04:55Z",
       "side": "none",
       "state": "open",
-      "result": -0.0576593184320352,
+      "result": -0.054817292674808504,
       "counted": false,
       "why": "no side stated: counts against clarity only"
      }
@@ -283175,17 +284475,17 @@
     "label": null,
     "wins": 11,
     "hit_rate": 0.3333333333333333,
-    "avg_result": -0.07042462278094391,
+    "avg_result": -0.06771971620429645,
     "components": {
      "hit": 33.333333333333336,
-     "quality": 33.44093034745469,
+     "quality": 34.42094728978584,
      "clarity": 94.28571428571429
     },
-    "raw": 42.519229281839024,
+    "raw": 42.911236058771486,
     "weight": 0.7674418604651163,
-    "score": 44.25894340234158,
+    "score": 44.559785812545556,
     "rank": 6,
-    "display": "44.3"
+    "display": "44.6"
    },
    "Corbanu": {
     "calls_total": 8,
@@ -283198,10 +284498,10 @@
       "posted_at": "2026-09-04T20:09:40Z",
       "side": "short",
       "state": "open",
-      "result": 0.4613987284287012,
+      "result": 0.3899325971604761,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.9901757614922
+      "quality": 99.95898805694921
      },
      {
       "post_id": "corbanu:cxmt-entry",
@@ -283209,10 +284509,10 @@
       "posted_at": "2026-09-04T20:09:40Z",
       "side": "long",
       "state": "open",
-      "result": -0.28755884008671806,
+      "result": -0.2702871036903066,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.316896324455783
+      "quality": 0.44706443032052334
      },
      {
       "post_id": "corbanu:jp225-entry",
@@ -283220,10 +284520,10 @@
       "posted_at": "2026-09-16T00:00:00Z",
       "side": "short",
       "state": "open",
-      "result": 0.08741984156921911,
+      "result": 0.0729598893499308,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 85.17504814390401
+      "quality": 81.14099477345383
      },
      {
       "post_id": "corbanu:kioxia-entry",
@@ -283231,10 +284531,10 @@
       "posted_at": "2026-09-16T00:00:00Z",
       "side": "long",
       "state": "open",
-      "result": -0.5071474076995419,
+      "result": -0.470424415253466,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.0039351065505002225
+      "quality": 0.00820181227022232
      },
      {
       "post_id": "corbanu:orcl-entry",
@@ -283242,10 +284542,10 @@
       "posted_at": "2026-09-26T23:10:53Z",
       "side": "long",
       "state": "open",
-      "result": -0.20226185297955623,
+      "result": -0.18653037552559082,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 1.720438205990554
+      "quality": 2.341677084156508
      },
      {
       "post_id": "corbanu:aapl-entry",
@@ -283253,10 +284553,10 @@
       "posted_at": "2026-09-27T21:27:41Z",
       "side": "short",
       "state": "open",
-      "result": 0.03396902823895864,
+      "result": 0.03917016837589249,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 66.36004318618166
+      "quality": 68.64131536164834
      },
      {
       "post_id": "corbanu:skhx-entry",
@@ -283264,10 +284564,10 @@
       "posted_at": "2026-09-27T21:27:41Z",
       "side": "long",
       "state": "open",
-      "result": -0.36201186900139215,
+      "result": -0.33625906659828564,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.07166275814499556
+      "quality": 0.11988639066590423
      },
      {
       "post_id": "corbanu:cbrs-add",
@@ -283275,24 +284575,24 @@
       "posted_at": "2026-09-30T03:33:23Z",
       "side": "short",
       "state": "open",
-      "result": 0.4152784264881415,
+      "result": 0.33769266697804756,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.97529242618197
+      "quality": 99.88349823436079
      }
     ],
     "label": "small sample",
     "wins": 4,
     "hit_rate": 0.5,
-    "avg_result": -0.045114243130273485,
+    "avg_result": -0.05296820490041276,
     "components": {
      "hit": 50.0,
-     "quality": 44.20168648911271,
+     "quality": 44.06770326797817,
      "clarity": 100.0
     },
-    "raw": 55.18067459564509,
+    "raw": 55.12708130719127,
     "weight": 0.4444444444444444,
-    "score": 52.302522042508926,
+    "score": 52.27870280319612,
     "rank": 3,
     "display": "52.3"
    },
@@ -283307,24 +284607,24 @@
       "posted_at": "2026-10-25T23:02:23Z",
       "side": "long",
       "state": "open",
-      "result": -0.44797015348811275,
+      "result": -0.4463996784194044,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.012850643405002415
+      "quality": 0.013260627169863426
      }
     ],
     "label": "small sample",
     "wins": 0,
     "hit_rate": 0.0,
-    "avg_result": -0.44797015348811275,
+    "avg_result": -0.4463996784194044,
     "components": {
      "hit": 0.0,
-     "quality": 0.012850643405002415,
+     "quality": 0.013260627169863426,
      "clarity": 100.0
     },
-    "raw": 15.005140257362001,
+    "raw": 15.005304250867946,
     "weight": 0.09090909090909091,
-    "score": 46.818649114305636,
+    "score": 46.818664022806175,
     "rank": 5,
     "display": "46.8"
    },
@@ -283339,10 +284639,10 @@
       "posted_at": "2026-10-22T14:42:31Z",
       "side": "long",
       "state": "open",
-      "result": -0.45961933025573387,
+      "result": -0.4580819960430864,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.010180122591606278
+      "quality": 0.01049795586869351
      },
      {
       "post_id": "2113602987008356795",
@@ -283350,10 +284650,10 @@
       "posted_at": "2026-10-23T12:06:35Z",
       "side": "short",
       "state": "open",
-      "result": 0.08907531652993061,
+      "result": 0.0863280389646579,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 85.5882767578801
+      "quality": 84.89719773810299
      },
      {
       "post_id": "2115550350832996432",
@@ -283361,10 +284661,10 @@
       "posted_at": "2026-10-28T21:04:43Z",
       "side": "short",
       "state": "open",
-      "result": 0.04582922157079006,
+      "result": 0.050966506066059125,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 71.43456491952116
+      "quality": 73.48420946835077
      },
      {
       "post_id": "2115966476817739790",
@@ -283372,10 +284672,10 @@
       "posted_at": "2026-10-30T00:38:15Z",
       "side": "long",
       "state": "open",
-      "result": -0.4290342239471405,
+      "result": -0.44704429547422775,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.018766123580391536
+      "quality": 0.013090786197658133
      },
      {
       "post_id": "2115966476817739790",
@@ -283383,10 +284683,10 @@
       "posted_at": "2026-10-30T00:38:15Z",
       "side": "long",
       "state": "open",
-      "result": -0.39560708744998774,
+      "result": -0.40026128847881104,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.036613517900001114
+      "quality": 0.03336028220756049
      },
      {
       "post_id": "2116203980111933911",
@@ -283394,10 +284694,10 @@
       "posted_at": "2026-10-30T16:22:00Z",
       "side": "short",
       "state": "open",
-      "result": 0.09106869422883979,
+      "result": 0.08106288610803103,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 86.07309006391124
+      "quality": 83.49685120355139
      },
      {
       "post_id": "2116304617047007308",
@@ -283405,26 +284705,26 @@
       "posted_at": "2026-10-30T23:01:54Z",
       "side": "short",
       "state": "open",
-      "result": 0.6206180376361004,
+      "result": 0.5473598086726665,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 99.9995932023354
+      "quality": 99.99823929960013
      }
     ],
     "label": "small sample",
     "wins": 4,
     "hit_rate": 0.5714285714285714,
-    "avg_result": -0.06252419595531447,
+    "avg_result": -0.07709576288353008,
     "components": {
      "hit": 57.142857142857146,
-     "quality": 49.02301210110284,
+     "quality": 48.84763524769703,
      "clarity": 100.0
     },
-    "raw": 60.32349055472685,
+    "raw": 60.253339813364526,
     "weight": 0.4117647058823529,
-    "score": 54.25084905194635,
+    "score": 54.221963452561866,
     "rank": 2,
-    "display": "54.3"
+    "display": "54.2"
    },
    "koolkrypto223": {
     "calls_total": 4,
@@ -283437,7 +284737,7 @@
       "posted_at": "2026-11-01T14:23:44Z",
       "side": "none",
       "state": "open",
-      "result": -0.2740690281562216,
+      "result": -0.26203451407811085,
       "counted": false,
       "why": "no side stated: counts against clarity only"
      },
@@ -283447,10 +284747,10 @@
       "posted_at": "2026-11-01T14:23:44Z",
       "side": "long",
       "state": "open",
-      "result": -0.34086646373335794,
+      "result": -0.2803246932939766,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.10934435783388352
+      "quality": 0.3660479747609031
      },
      {
       "post_id": "2118181656398090718",
@@ -283458,10 +284758,10 @@
       "posted_at": "2026-11-05T03:20:35Z",
       "side": "long",
       "state": "open",
-      "result": -0.6301536854020637,
+      "result": -0.62732378423092,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.00033616552556026136
+      "quality": 0.00035574048913389333
      },
      {
       "post_id": "2118181656398090718",
@@ -283469,24 +284769,24 @@
       "posted_at": "2026-11-05T03:20:35Z",
       "side": "long",
       "state": "open",
-      "result": -0.6759800357293119,
+      "result": -0.6763251429053495,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.00013443471421936692
+      "quality": 0.00013351002260719724
      }
     ],
     "label": "small sample",
     "wins": 0,
     "hit_rate": 0.0,
-    "avg_result": -0.5490000616215779,
+    "avg_result": -0.527991206810082,
     "components": {
      "hit": 0.0,
-     "quality": 0.036604986024554385,
+     "quality": 0.1221790750908814,
      "clarity": 75.0
     },
-    "raw": 11.264641994409821,
+    "raw": 11.298871630036352,
     "weight": 0.23076923076923078,
-    "score": 41.06107122947919,
+    "score": 41.068970376162234,
     "rank": 8,
     "display": "41.1"
    },
@@ -283501,7 +284801,7 @@
       "posted_at": "2025-09-24T06:48:11Z",
       "side": "long",
       "state": "open",
-      "result": 10.2442650027528,
+      "result": 10.94622866581024,
       "counted": true,
       "why": "return for the side since the post (open)",
       "quality": 100.0
@@ -283510,7 +284810,7 @@
     "label": "small sample",
     "wins": 1,
     "hit_rate": 1.0,
-    "avg_result": 10.2442650027528,
+    "avg_result": 10.94622866581024,
     "components": {
      "hit": 100.0,
      "quality": 100.0,
@@ -283533,10 +284833,10 @@
       "posted_at": "2026-10-31T07:35:23Z",
       "side": "long",
       "state": "open",
-      "result": -0.38546104347516086,
+      "result": -0.3893647172064669,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.04484696988704684
+      "quality": 0.04148020115417239
      },
      {
       "post_id": "2116433840499790164",
@@ -283544,24 +284844,24 @@
       "posted_at": "2026-10-31T07:35:23Z",
       "side": "long",
       "state": "open",
-      "result": -0.27563158490993545,
+      "result": -0.2636229749631811,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.401925365814634
+      "quality": 0.5104782895552802
      }
     ],
     "label": "small sample",
     "wins": 0,
     "hit_rate": 0.0,
-    "avg_result": -0.33054631419254815,
+    "avg_result": -0.326493846084824,
     "components": {
      "hit": 0.0,
-     "quality": 0.22338616785084042,
+     "quality": 0.2759792453547263,
      "clarity": 100.0
     },
-    "raw": 15.089354467140335,
+    "raw": 15.11039169814189,
     "weight": 0.16666666666666666,
-    "score": 44.181559077856726,
+    "score": 44.18506528302365,
     "rank": 7,
     "display": "44.2"
    },
@@ -283576,24 +284876,24 @@
       "posted_at": "2026-10-30T08:56:27Z",
       "side": "long",
       "state": "open",
-      "result": -0.34365496267625095,
+      "result": -0.3440696709980646,
       "counted": true,
       "why": "return for the side since the post (open)",
-      "quality": 0.1034192881056697
+      "quality": 0.10256593492291444
      }
     ],
     "label": "small sample",
     "wins": 0,
     "hit_rate": 0.0,
-    "avg_result": -0.34365496267625095,
+    "avg_result": -0.3440696709980646,
     "components": {
      "hit": 0.0,
-     "quality": 0.1034192881056697,
+     "quality": 0.10256593492291444,
      "clarity": 100.0
     },
-    "raw": 15.041367715242268,
+    "raw": 15.041026373969165,
     "weight": 0.09090909090909091,
-    "score": 46.82194251956748,
+    "score": 46.82191148854265,
     "rank": 4,
     "display": "46.8"
    }
