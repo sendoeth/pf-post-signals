@@ -30,21 +30,21 @@
  "rule": "bull: close > SMA200 and SMA50 > SMA200; bear: close < SMA200 and SMA50 < SMA200; chop: otherwise; a regime (the first one included) needs the same raw state on 3 consecutive days; vol high when 30d realized vol (pstdev of log returns x sqrt 365) > 1.5x the median of the previous 365 days' vols (no tag until 182 of them exist); a call takes the label of the last bar closed at or before its time, none when the data does not reach it",
  "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d",
  "bars": {
-  "count": 3234,
+  "count": 3235,
   "first": "2018-02-09",
-  "last": "2026-12-17",
-  "sha256": "d511d10854d9079a7284c5f1c5a8b401a1861a23f788ae9fd4c04d374ce96b9b"
+  "last": "2026-12-18",
+  "sha256": "791462f6c7460086df10edcb9e5abed017ede389c7c5dea89c26bccc10406fa9"
  },
- "charts_sha256": "6294ce85243b301e1f285f6eaffa6b76c2cef1c1eee671d301adf33095e78016",
- "prices_as_of": "2026-12-18T00:46:05Z",
+ "charts_sha256": "fbbde7f8c6c10184cd9ed32265870e1e8d5e1b9b83176b8738398479af1e7255",
+ "prices_as_of": "2026-12-19T00:39:33Z",
  "current": {
-  "day": "2026-12-17",
+  "day": "2026-12-18",
   "regime": "bear",
   "vol_tag": "high",
-  "close": 44843.37,
-  "sma_fast": 61545.57620000022,
-  "sma_slow": 69182.95614999972,
-  "vol": 0.8316343851377109
+  "close": 45741.63,
+  "sma_fast": 60900.57100000023,
+  "sma_slow": 69054.61979999972,
+  "vol": 0.8364877334731027
  },
  "runs": [
   {
@@ -350,8 +350,8 @@
   {
    "regime": "bear",
    "start": "2026-12-06",
-   "end": "2026-12-17",
-   "days": 12
+   "end": "2026-12-18",
+   "days": 13
   }
  ],
  "transitions": {
@@ -369,7 +369,7 @@
    "bear": {
     "bull": 0,
     "chop": 11,
-    "bear": 1132
+    "bear": 1133
    }
   },
   "probabilities": {
@@ -385,8 +385,8 @@
    },
    "bear": {
     "bull": 0.0,
-    "chop": 0.009623797025371828,
-    "bear": 0.9903762029746281
+    "chop": 0.009615384615384616,
+    "bear": 0.9903846153846154
    }
   }
  },
@@ -401,10 +401,10 @@
     "share_up": 0.4972
    },
    "chop": {
-    "days": 419,
-    "mean": 0.0425,
-    "median": 0.032,
-    "share_up": 0.611
+    "days": 420,
+    "mean": 0.0418,
+    "median": 0.0311,
+    "share_up": 0.6095
    },
    "bear": {
     "days": 1007,
@@ -419,8 +419,8 @@
    "param": "sma_slow",
    "value": 180,
    "base": 200,
-   "days_compared": 2908,
-   "days_same": 2783,
+   "days_compared": 2909,
+   "days_same": 2784,
    "days_same_share": 0.957,
    "calls_same": 58,
    "calls": 59
@@ -429,8 +429,8 @@
    "param": "sma_slow",
    "value": 220,
    "base": 200,
-   "days_compared": 2908,
-   "days_same": 2736,
+   "days_compared": 2909,
+   "days_same": 2737,
    "days_same_share": 0.9409,
    "calls_same": 59,
    "calls": 59
@@ -439,8 +439,8 @@
    "param": "sma_fast",
    "value": 40,
    "base": 50,
-   "days_compared": 2908,
-   "days_same": 2823,
+   "days_compared": 2909,
+   "days_same": 2824,
    "days_same_share": 0.9708,
    "calls_same": 58,
    "calls": 59
@@ -449,8 +449,8 @@
    "param": "sma_fast",
    "value": 60,
    "base": 50,
-   "days_compared": 2908,
-   "days_same": 2817,
+   "days_compared": 2909,
+   "days_same": 2818,
    "days_same_share": 0.9687,
    "calls_same": 57,
    "calls": 59
@@ -459,8 +459,8 @@
    "param": "confirm",
    "value": 2,
    "base": 3,
-   "days_compared": 2908,
-   "days_same": 2847,
+   "days_compared": 2909,
+   "days_same": 2848,
    "days_same_share": 0.979,
    "calls_same": 59,
    "calls": 59
@@ -469,8 +469,8 @@
    "param": "confirm",
    "value": 4,
    "base": 3,
-   "days_compared": 2908,
-   "days_same": 2840,
+   "days_compared": 2909,
+   "days_same": 2841,
    "days_same_share": 0.9766,
    "calls_same": 59,
    "calls": 59
@@ -479,8 +479,8 @@
    "param": "confirm",
    "value": 5,
    "base": 3,
-   "days_compared": 2908,
-   "days_same": 2790,
+   "days_compared": 2909,
+   "days_same": 2791,
    "days_same_share": 0.9594,
    "calls_same": 59,
    "calls": 59
@@ -489,8 +489,8 @@
    "param": "vol_mult",
    "value": 1.3,
    "base": 1.5,
-   "days_compared": 2908,
-   "days_same": 2908,
+   "days_compared": 2909,
+   "days_same": 2909,
    "days_same_share": 1.0,
    "calls_same": 59,
    "calls": 59
@@ -499,8 +499,8 @@
    "param": "vol_mult",
    "value": 1.7,
    "base": 1.5,
-   "days_compared": 2908,
-   "days_same": 2908,
+   "days_compared": 2909,
+   "days_same": 2909,
    "days_same_share": 1.0,
    "calls_same": 59,
    "calls": 59
@@ -866,9 +866,9 @@
     "calls": 18,
     "scored": 16,
     "hit_rate": 0.3125,
-    "avg_result": -0.09322606289543409,
-    "score": 44.18092110797089,
-    "display": "44.2",
+    "avg_result": -0.08539659812391284,
+    "score": 44.317323378441856,
+    "display": "44.3",
     "label": "limited sample",
     "weight": 0.6153846153846154
    },
@@ -876,8 +876,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.0,
-    "avg_result": -0.38899161847432134,
-    "score": 44.17008492411808,
+    "avg_result": -0.3853019788310274,
+    "score": 44.17005492256947,
     "display": "44.2",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -886,9 +886,9 @@
     "calls": 15,
     "scored": 15,
     "hit_rate": 0.4666666666666667,
-    "avg_result": 0.02020215262182222,
-    "score": 52.47666593677371,
-    "display": "52.5",
+    "avg_result": 0.019027153117047235,
+    "score": 52.652872213284745,
+    "display": "52.7",
     "label": "limited sample",
     "weight": 0.6
    },
@@ -899,9 +899,9 @@
     "calls": 6,
     "scored": 6,
     "hit_rate": 0.5,
-    "avg_result": -0.09363815109494146,
-    "score": 51.386903763461284,
-    "display": "51.4",
+    "avg_result": -0.09842460005748617,
+    "score": 51.0335220878611,
+    "display": "51.0",
     "label": "small sample",
     "weight": 0.375
    },
@@ -909,8 +909,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.5,
-    "avg_result": 0.04142260106965734,
-    "score": 51.26297929516129,
+    "avg_result": 0.025149915125618316,
+    "score": 51.259880936698416,
     "display": "51.3",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -923,8 +923,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.4405355983705884,
-    "score": 46.81872401748719,
+    "avg_result": -0.42932893380737025,
+    "score": 46.818860213027804,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -938,9 +938,9 @@
     "calls": 7,
     "scored": 7,
     "hit_rate": 0.5714285714285714,
-    "avg_result": -0.0927741687365394,
-    "score": 53.87348350708092,
-    "display": "53.9",
+    "avg_result": -0.0940690293202102,
+    "score": 53.56169953925212,
+    "display": "53.6",
     "label": "small sample",
     "weight": 0.4117647058823529
    },
@@ -953,8 +953,8 @@
     "calls": 4,
     "scored": 3,
     "hit_rate": 0.0,
-    "avg_result": -0.5195616244445408,
-    "score": 41.07593266385058,
+    "avg_result": -0.4814623671266561,
+    "score": 41.09325172335854,
     "display": "41.1",
     "label": "small sample",
     "weight": 0.23076923076923078
@@ -968,7 +968,7 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 1.0,
-    "avg_result": 11.06276380987337,
+    "avg_result": 11.396770049550376,
     "score": 54.54545454545455,
     "display": "54.5",
     "label": "small sample",
@@ -983,8 +983,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.0,
-    "avg_result": -0.3250165249731753,
-    "score": 44.17910887216598,
+    "avg_result": -0.2856368524006898,
+    "score": 44.19551814217917,
     "display": "44.2",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -998,8 +998,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.34310201824716624,
-    "score": 46.821984295829814,
+    "avg_result": -0.32471661598009405,
+    "score": 46.823671642738894,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -1013,9 +1013,9 @@
     "calls": 40,
     "scored": 37,
     "hit_rate": 0.35135135135135137,
-    "avg_result": 0.14506873448441276,
-    "score": 44.196159954302175,
-    "display": "44.2",
+    "avg_result": 0.16247803562196136,
+    "score": 44.04795022558432,
+    "display": "44.0",
     "label": null,
     "weight": 0.7872340425531915
    },
@@ -1023,8 +1023,8 @@
     "calls": 4,
     "scored": 4,
     "hit_rate": 0.25,
-    "avg_result": -0.173784508702332,
-    "score": 46.085483616525174,
+    "avg_result": -0.18007603185270454,
+    "score": 46.082802165086754,
     "display": "46.1",
     "label": "small sample",
     "weight": 0.2857142857142857
@@ -1033,9 +1033,9 @@
     "calls": 15,
     "scored": 15,
     "hit_rate": 0.4666666666666667,
-    "avg_result": 0.02020215262182222,
-    "score": 52.47666593677371,
-    "display": "52.5",
+    "avg_result": 0.019027153117047235,
+    "score": 52.652872213284745,
+    "display": "52.7",
     "label": "limited sample",
     "weight": 0.6
    },
@@ -1048,9 +1048,9 @@
     "calls": 31,
     "scored": 29,
     "hit_rate": 0.27586206896551724,
-    "avg_result": -0.14814870575473418,
-    "score": 41.2557682236998,
-    "display": "41.3",
+    "avg_result": -0.14455911541578578,
+    "score": 41.3737039526085,
+    "display": "41.4",
     "label": "limited sample",
     "weight": 0.7435897435897436
    },
@@ -1058,9 +1058,9 @@
     "calls": 4,
     "scored": 4,
     "hit_rate": 1.0,
-    "avg_result": 0.5824361282347592,
-    "score": 62.87777186638178,
-    "display": "62.9",
+    "avg_result": 0.585168029042209,
+    "score": 63.11718347345307,
+    "display": "63.1",
     "label": "small sample",
     "weight": 0.2857142857142857
    }
@@ -1070,9 +1070,9 @@
     "calls": 8,
     "scored": 8,
     "hit_rate": 0.5,
-    "avg_result": -0.059872963053791764,
-    "score": 52.07478954207311,
-    "display": "52.1",
+    "avg_result": -0.06753097126171005,
+    "score": 51.75860692478659,
+    "display": "51.8",
     "label": "small sample",
     "weight": 0.4444444444444444
    },
@@ -1083,8 +1083,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.4405355983705884,
-    "score": 46.81872401748719,
+    "avg_result": -0.42932893380737025,
+    "score": 46.818860213027804,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -1096,9 +1096,9 @@
     "calls": 7,
     "scored": 7,
     "hit_rate": 0.5714285714285714,
-    "avg_result": -0.0927741687365394,
-    "score": 53.87348350708092,
-    "display": "53.9",
+    "avg_result": -0.0940690293202102,
+    "score": 53.56169953925212,
+    "display": "53.6",
     "label": "small sample",
     "weight": 0.4117647058823529
    },
@@ -1109,8 +1109,8 @@
     "calls": 4,
     "scored": 3,
     "hit_rate": 0.0,
-    "avg_result": -0.5195616244445408,
-    "score": 41.07593266385058,
+    "avg_result": -0.4814623671266561,
+    "score": 41.09325172335854,
     "display": "41.1",
     "label": "small sample",
     "weight": 0.23076923076923078
@@ -1122,7 +1122,7 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 1.0,
-    "avg_result": 11.06276380987337,
+    "avg_result": 11.396770049550376,
     "score": 54.54545454545455,
     "display": "54.5",
     "label": "small sample",
@@ -1135,8 +1135,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.0,
-    "avg_result": -0.3250165249731753,
-    "score": 44.17910887216598,
+    "avg_result": -0.2856368524006898,
+    "score": 44.19551814217917,
     "display": "44.2",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -1148,8 +1148,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.34310201824716624,
-    "score": 46.821984295829814,
+    "avg_result": -0.32471661598009405,
+    "score": 46.823671642738894,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -1161,9 +1161,9 @@
     "calls": 55,
     "scored": 52,
     "hit_rate": 0.3269230769230769,
-    "avg_result": 0.05087870995196619,
-    "score": 42.79231735851771,
-    "display": "42.8",
+    "avg_result": 0.06223304559978124,
+    "score": 42.6963495656774,
+    "display": "42.7",
     "label": null,
     "weight": 0.8387096774193549
    },
@@ -1171,9 +1171,9 @@
     "calls": 4,
     "scored": 4,
     "hit_rate": 1.0,
-    "avg_result": 0.5824361282347592,
-    "score": 62.87777186638178,
-    "display": "62.9",
+    "avg_result": 0.585168029042209,
+    "score": 63.11718347345307,
+    "display": "63.1",
     "label": "small sample",
     "weight": 0.2857142857142857
    }
