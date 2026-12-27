@@ -32,8 +32,8 @@
     "now": {
      "source": "binance",
      "symbol": "SOLUSDT",
-     "at": "2026-12-26T01:00:00Z",
-     "price": 61.24
+     "at": "2026-12-27T00:00:00Z",
+     "price": 59.97
     },
     "peak": {
      "source": "binance",
@@ -41,7 +41,7 @@
      "day": "2025-01-19",
      "high": 295.83
     },
-    "multiple_now": 1.7440833879190045,
+    "multiple_now": 1.707914447640475,
     "multiple_peak": 8.425084726454589,
     "sources_tried": [
      {
@@ -61,7 +61,7 @@
    },
    "score_neutral": true,
    "file": "sources/early/mert/SOL.json",
-   "file_sha256": "0271f6d7f7c94b2699d15c15cf4eeede46e3da828eebf485f846e476c9ec21fd",
+   "file_sha256": "c0194fc40811407cd347ea15fb9ca0a8c77e033e3b35fdd7ae3a8fbe64a1d31d",
    "searches": 59,
    "first_call": null
   },
@@ -96,8 +96,8 @@
     "now": {
      "source": "binance",
      "symbol": "ZECUSDT",
-     "at": "2026-12-26T01:00:00Z",
-     "price": 817.1
+     "at": "2026-12-27T00:00:00Z",
+     "price": 804.5
     },
     "peak": {
      "source": "binance",
@@ -105,7 +105,7 @@
      "day": "2026-09-26",
      "high": 1698.0
     },
-    "multiple_now": 25.84123972169513,
+    "multiple_now": 25.442757748260593,
     "multiple_peak": 53.70018975332068,
     "sources_tried": [
      {
@@ -121,7 +121,7 @@
    },
    "score_neutral": true,
    "file": "sources/early/mert/ZEC.json",
-   "file_sha256": "48bfa3c2bfd15aabaac0af2c8d834f9b32ab31defa8aaca4ef203f3dec6905cd",
+   "file_sha256": "2fb75667cc94461301b01fbd231b5db60b43b4d627d7f13164c1d0602508f3c1",
    "searches": 57,
    "first_call": {
     "call": {
