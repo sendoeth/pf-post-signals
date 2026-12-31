@@ -32,8 +32,8 @@
   "now": {
    "source": "binance",
    "symbol": "ZECUSDT",
-   "at": "2026-12-30T01:00:00Z",
-   "price": 871.9
+   "at": "2026-12-31T01:00:00Z",
+   "price": 1003.8
   },
   "peak": {
    "source": "binance",
@@ -41,7 +41,7 @@
    "day": "2026-09-26",
    "high": 1698.0
   },
-  "multiple_now": 27.574320050600885,
+  "multiple_now": 31.745730550284627,
   "multiple_peak": 53.70018975332068,
   "sources_tried": [
    {

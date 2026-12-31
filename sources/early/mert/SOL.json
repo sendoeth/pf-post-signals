@@ -32,8 +32,8 @@
   "now": {
    "source": "binance",
    "symbol": "SOLUSDT",
-   "at": "2026-12-30T01:00:00Z",
-   "price": 59.51
+   "at": "2026-12-31T01:00:00Z",
+   "price": 61.51
   },
   "peak": {
    "source": "binance",
@@ -41,7 +41,7 @@
    "day": "2025-01-19",
    "high": 295.83
   },
-  "multiple_now": 1.6948138865947084,
+  "multiple_now": 1.7517728476632586,
   "multiple_peak": 8.425084726454589,
   "sources_tried": [
    {
