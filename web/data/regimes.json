@@ -30,21 +30,21 @@
  "rule": "bull: close > SMA200 and SMA50 > SMA200; bear: close < SMA200 and SMA50 < SMA200; chop: otherwise; a regime (the first one included) needs the same raw state on 3 consecutive days; vol high when 30d realized vol (pstdev of log returns x sqrt 365) > 1.5x the median of the previous 365 days' vols (no tag until 182 of them exist); a call takes the label of the last bar closed at or before its time, none when the data does not reach it",
  "source": "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d",
  "bars": {
-  "count": 3247,
+  "count": 3248,
   "first": "2018-02-09",
-  "last": "2026-12-30",
-  "sha256": "11d6662dc3a032e10bcd88e90376800f9a17627bb06ef36d5cb8b1150bf9c261"
+  "last": "2026-12-31",
+  "sha256": "475596c48b1567d3052ba6b22dc977d0077fa3d2c0eb372b001220336657f68d"
  },
- "charts_sha256": "e6f60d551af5b090007edf5bd7af8fe1dc54e42f18cca7bcc779f3cd74cb420e",
- "prices_as_of": "2026-12-31T01:45:53Z",
+ "charts_sha256": "80e1d377760f8b4251b3bc60c39edfa3d41847e077ff403951fcc91b32cb97e9",
+ "prices_as_of": "2027-01-01T01:56:48Z",
  "current": {
-  "day": "2026-12-30",
+  "day": "2026-12-31",
   "regime": "bear",
   "vol_tag": "high",
-  "close": 49999.98,
-  "sma_fast": 54073.00660000023,
-  "sma_slow": 68156.93124999973,
-  "vol": 0.8964147710649718
+  "close": 49382.95,
+  "sma_fast": 53580.36180000023,
+  "sma_slow": 68075.11374999974,
+  "vol": 0.8963053220323541
  },
  "runs": [
   {
@@ -350,8 +350,8 @@
   {
    "regime": "bear",
    "start": "2026-12-06",
-   "end": "2026-12-30",
-   "days": 25
+   "end": "2026-12-31",
+   "days": 26
   }
  ],
  "transitions": {
@@ -369,7 +369,7 @@
    "bear": {
     "bull": 0,
     "chop": 11,
-    "bear": 1145
+    "bear": 1146
    }
   },
   "probabilities": {
@@ -385,8 +385,8 @@
    },
    "bear": {
     "bull": 0.0,
-    "chop": 0.009515570934256055,
-    "bear": 0.990484429065744
+    "chop": 0.00950734658599827,
+    "bear": 0.9904926534140017
    }
   }
  },
@@ -401,10 +401,10 @@
     "share_up": 0.4972
    },
    "chop": {
-    "days": 432,
-    "mean": 0.035,
-    "median": 0.0251,
-    "share_up": 0.5926
+    "days": 433,
+    "mean": 0.0346,
+    "median": 0.0249,
+    "share_up": 0.5912
    },
    "bear": {
     "days": 1007,
@@ -419,8 +419,8 @@
    "param": "sma_slow",
    "value": 180,
    "base": 200,
-   "days_compared": 2921,
-   "days_same": 2796,
+   "days_compared": 2922,
+   "days_same": 2797,
    "days_same_share": 0.9572,
    "calls_same": 58,
    "calls": 59
@@ -429,8 +429,8 @@
    "param": "sma_slow",
    "value": 220,
    "base": 200,
-   "days_compared": 2921,
-   "days_same": 2749,
+   "days_compared": 2922,
+   "days_same": 2750,
    "days_same_share": 0.9411,
    "calls_same": 59,
    "calls": 59
@@ -439,8 +439,8 @@
    "param": "sma_fast",
    "value": 40,
    "base": 50,
-   "days_compared": 2921,
-   "days_same": 2836,
+   "days_compared": 2922,
+   "days_same": 2837,
    "days_same_share": 0.9709,
    "calls_same": 58,
    "calls": 59
@@ -449,9 +449,9 @@
    "param": "sma_fast",
    "value": 60,
    "base": 50,
-   "days_compared": 2921,
-   "days_same": 2830,
-   "days_same_share": 0.9688,
+   "days_compared": 2922,
+   "days_same": 2831,
+   "days_same_share": 0.9689,
    "calls_same": 57,
    "calls": 59
   },
@@ -459,8 +459,8 @@
    "param": "confirm",
    "value": 2,
    "base": 3,
-   "days_compared": 2921,
-   "days_same": 2860,
+   "days_compared": 2922,
+   "days_same": 2861,
    "days_same_share": 0.9791,
    "calls_same": 59,
    "calls": 59
@@ -469,8 +469,8 @@
    "param": "confirm",
    "value": 4,
    "base": 3,
-   "days_compared": 2921,
-   "days_same": 2853,
+   "days_compared": 2922,
+   "days_same": 2854,
    "days_same_share": 0.9767,
    "calls_same": 59,
    "calls": 59
@@ -479,8 +479,8 @@
    "param": "confirm",
    "value": 5,
    "base": 3,
-   "days_compared": 2921,
-   "days_same": 2803,
+   "days_compared": 2922,
+   "days_same": 2804,
    "days_same_share": 0.9596,
    "calls_same": 59,
    "calls": 59
@@ -489,8 +489,8 @@
    "param": "vol_mult",
    "value": 1.3,
    "base": 1.5,
-   "days_compared": 2921,
-   "days_same": 2921,
+   "days_compared": 2922,
+   "days_same": 2922,
    "days_same_share": 1.0,
    "calls_same": 59,
    "calls": 59
@@ -499,8 +499,8 @@
    "param": "vol_mult",
    "value": 1.7,
    "base": 1.5,
-   "days_compared": 2921,
-   "days_same": 2921,
+   "days_compared": 2922,
+   "days_same": 2922,
    "days_same_share": 1.0,
    "calls_same": 59,
    "calls": 59
@@ -858,7 +858,7 @@
    }
   ],
   "switches": 50,
-  "switches_per_year": 6.0
+  "switches_per_year": 5.99
  },
  "per_regime": {
   "BobLoukas": {
@@ -866,9 +866,9 @@
     "calls": 18,
     "scored": 16,
     "hit_rate": 0.3125,
-    "avg_result": -0.044754240668106814,
-    "score": 44.444255635259545,
-    "display": "44.4",
+    "avg_result": -0.06096104254157811,
+    "score": 44.31913035024951,
+    "display": "44.3",
     "label": "limited sample",
     "weight": 0.6153846153846154
    },
@@ -876,8 +876,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.0,
-    "avg_result": -0.3637130645933216,
-    "score": 44.17171506393904,
+    "avg_result": -0.3526428276567588,
+    "score": 44.17260208016821,
     "display": "44.2",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -885,10 +885,10 @@
    "bear": {
     "calls": 15,
     "scored": 15,
-    "hit_rate": 0.4666666666666667,
-    "avg_result": 0.001933585549172682,
-    "score": 52.677585171053906,
-    "display": "52.7",
+    "hit_rate": 0.6,
+    "avg_result": 0.020940869251689306,
+    "score": 57.372651730501055,
+    "display": "57.4",
     "label": "limited sample",
     "weight": 0.6
    },
@@ -899,9 +899,9 @@
     "calls": 6,
     "scored": 6,
     "hit_rate": 0.5,
-    "avg_result": -0.10347620209763271,
-    "score": 50.99561405412261,
-    "display": "51.0",
+    "avg_result": -0.10231736849964194,
+    "score": 51.121768893658576,
+    "display": "51.1",
     "label": "small sample",
     "weight": 0.375
    },
@@ -909,8 +909,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.5,
-    "avg_result": 0.0479787625924582,
-    "score": 51.25204635200309,
+    "avg_result": 0.05778537228381658,
+    "score": 51.25244463265924,
     "display": "51.3",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -923,8 +923,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.36325332868229177,
-    "score": 46.82072387513282,
+    "avg_result": -0.3851908243234998,
+    "score": 46.81982145042262,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -938,9 +938,9 @@
     "calls": 7,
     "scored": 7,
     "hit_rate": 0.5714285714285714,
-    "avg_result": -0.053724928053293,
-    "score": 53.64626906267459,
-    "display": "53.6",
+    "avg_result": -0.05738739984179236,
+    "score": 53.76465509124613,
+    "display": "53.8",
     "label": "small sample",
     "weight": 0.4117647058823529
    },
@@ -953,8 +953,8 @@
     "calls": 4,
     "scored": 3,
     "hit_rate": 0.0,
-    "avg_result": -0.5425968577806243,
-    "score": 41.087445700313516,
+    "avg_result": -0.544862226041751,
+    "score": 41.0749514694081,
     "display": "41.1",
     "label": "small sample",
     "weight": 0.23076923076923078
@@ -968,7 +968,7 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 1.0,
-    "avg_result": 17.421728757570193,
+    "avg_result": 17.467608735547806,
     "score": 54.54545454545455,
     "display": "54.5",
     "label": "small sample",
@@ -983,8 +983,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.0,
-    "avg_result": -0.25222705981453963,
-    "score": 44.21225462226325,
+    "avg_result": -0.24865783417572468,
+    "score": 44.22809342850034,
     "display": "44.2",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -998,8 +998,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.2759192701133536,
-    "score": 46.83271376950792,
+    "avg_result": -0.3113077135747857,
+    "score": 46.82535687083555,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -1013,9 +1013,9 @@
     "calls": 40,
     "scored": 37,
     "hit_rate": 0.35135135135135137,
-    "avg_result": 0.3496570785447308,
-    "score": 44.14107182504527,
-    "display": "44.1",
+    "avg_result": 0.34184365298965325,
+    "score": 44.156275455340946,
+    "display": "44.2",
     "label": null,
     "weight": 0.7872340425531915
    },
@@ -1023,8 +1023,8 @@
     "calls": 4,
     "scored": 4,
     "hit_rate": 0.25,
-    "avg_result": -0.1578671510004317,
-    "score": 46.07750978509325,
+    "avg_result": -0.1474287276864711,
+    "score": 46.078611468137815,
     "display": "46.1",
     "label": "small sample",
     "weight": 0.2857142857142857
@@ -1032,10 +1032,10 @@
    "bear": {
     "calls": 15,
     "scored": 15,
-    "hit_rate": 0.4666666666666667,
-    "avg_result": 0.001933585549172682,
-    "score": 52.677585171053906,
-    "display": "52.7",
+    "hit_rate": 0.6,
+    "avg_result": 0.020940869251689306,
+    "score": 57.372651730501055,
+    "display": "57.4",
     "label": "limited sample",
     "weight": 0.6
    },
@@ -1047,10 +1047,10 @@
    "normal": {
     "calls": 31,
     "scored": 29,
-    "hit_rate": 0.27586206896551724,
-    "avg_result": -0.1270082882954791,
-    "score": 41.45952279719221,
-    "display": "41.5",
+    "hit_rate": 0.3448275862068966,
+    "avg_result": -0.12562525240049832,
+    "score": 44.44438007106747,
+    "display": "44.4",
     "label": "limited sample",
     "weight": 0.7435897435897436
    },
@@ -1058,9 +1058,9 @@
     "calls": 4,
     "scored": 4,
     "hit_rate": 1.0,
-    "avg_result": 0.567187540982533,
-    "score": 63.15940128625018,
-    "display": "63.2",
+    "avg_result": 0.5691457556027557,
+    "score": 62.99687393550251,
+    "display": "63.0",
     "label": "small sample",
     "weight": 0.2857142857142857
    }
@@ -1070,9 +1070,9 @@
     "calls": 8,
     "scored": 8,
     "hit_rate": 0.5,
-    "avg_result": -0.06561246092510999,
-    "score": 51.71968783833327,
-    "display": "51.7",
+    "avg_result": -0.06229168330377731,
+    "score": 51.83209099391379,
+    "display": "51.8",
     "label": "small sample",
     "weight": 0.4444444444444444
    },
@@ -1083,8 +1083,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.36325332868229177,
-    "score": 46.82072387513282,
+    "avg_result": -0.3851908243234998,
+    "score": 46.81982145042262,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -1096,9 +1096,9 @@
     "calls": 7,
     "scored": 7,
     "hit_rate": 0.5714285714285714,
-    "avg_result": -0.053724928053293,
-    "score": 53.64626906267459,
-    "display": "53.6",
+    "avg_result": -0.05738739984179236,
+    "score": 53.76465509124613,
+    "display": "53.8",
     "label": "small sample",
     "weight": 0.4117647058823529
    },
@@ -1109,8 +1109,8 @@
     "calls": 4,
     "scored": 3,
     "hit_rate": 0.0,
-    "avg_result": -0.5425968577806243,
-    "score": 41.087445700313516,
+    "avg_result": -0.544862226041751,
+    "score": 41.0749514694081,
     "display": "41.1",
     "label": "small sample",
     "weight": 0.23076923076923078
@@ -1122,7 +1122,7 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 1.0,
-    "avg_result": 17.421728757570193,
+    "avg_result": 17.467608735547806,
     "score": 54.54545454545455,
     "display": "54.5",
     "label": "small sample",
@@ -1135,8 +1135,8 @@
     "calls": 2,
     "scored": 2,
     "hit_rate": 0.0,
-    "avg_result": -0.25222705981453963,
-    "score": 44.21225462226325,
+    "avg_result": -0.24865783417572468,
+    "score": 44.22809342850034,
     "display": "44.2",
     "label": "small sample",
     "weight": 0.16666666666666666
@@ -1148,8 +1148,8 @@
     "calls": 1,
     "scored": 1,
     "hit_rate": 0.0,
-    "avg_result": -0.2759192701133536,
-    "score": 46.83271376950792,
+    "avg_result": -0.3113077135747857,
+    "score": 46.82535687083555,
     "display": "46.8",
     "label": "small sample",
     "weight": 0.09090909090909091
@@ -1160,10 +1160,10 @@
    "normal": {
     "calls": 55,
     "scored": 52,
-    "hit_rate": 0.3269230769230769,
-    "avg_result": 0.19357878695116867,
-    "score": 42.7661785401907,
-    "display": "42.8",
+    "hit_rate": 0.36538461538461536,
+    "avg_result": 0.19415442819683848,
+    "score": 44.70782436411275,
+    "display": "44.7",
     "label": null,
     "weight": 0.8387096774193549
    },
@@ -1171,9 +1171,9 @@
     "calls": 4,
     "scored": 4,
     "hit_rate": 1.0,
-    "avg_result": 0.567187540982533,
-    "score": 63.15940128625018,
-    "display": "63.2",
+    "avg_result": 0.5691457556027557,
+    "score": 62.99687393550251,
+    "display": "63.0",
     "label": "small sample",
     "weight": 0.2857142857142857
    }
@@ -1208,7 +1208,7 @@
    "long": {
     "calls": 11,
     "scored": 11,
-    "wins": 4
+    "wins": 6
    },
    "short": {
     "calls": 4,
