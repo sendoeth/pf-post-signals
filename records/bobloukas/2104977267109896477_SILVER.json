@@ -22,10 +22,10 @@
   "price": 61.105
  },
  "latest": {
-  "at": "2026-12-31T21:59:58Z",
-  "price": 42.54
+  "at": "2026-12-31T21:00:00Z",
+  "price": 42.47
  },
- "change_since_post": -0.3038212912200311,
+ "change_since_post": -0.30496686032239584,
  "exits": {
   "1": {
    "at": "2026-09-30T17:00:00Z",
@@ -5946,18 +5946,14 @@
   [
    "2026-12-31T21:00:00Z",
    42.47
-  ],
-  [
-   "2026-12-31T21:59:58Z",
-   42.54
   ]
  ],
  "resolved_with": {
   "prices": "live:binance+yahoo",
-  "last_bar_at": "2026-12-31T21:59:58Z",
+  "last_bar_at": "2026-12-31T21:00:00Z",
   "max_lag_days": 2,
   "session_lag_days": 4,
-  "daily_until": "2025-01-06T01:00:00Z"
+  "daily_until": "2025-01-07T02:00:00Z"
  },
  "signed_returns": {
   "1": 0.008346289174371968,
